@@ -169,9 +169,11 @@ export default function AdmissionPage({
               {/* 3 Quick Value Badges */}
               <div className="space-y-2.5 w-full pt-1">
                 {[
-                  { text: "1:8 Educator Ratio with Certified Montessori Teachers", bg: "bg-[#FFEFE6]", color: "text-[#F65A36]" },
+                  { text: "1:20 Educator Ratio with Certified Montessori Teachers", bg: "bg-[#FFEFE6]", color: "text-[#F65A36]" },
                   { text: "NEP 2020 Aligned & Froebel Play-Based Curriculum", bg: "bg-[#E3F1FB]", color: "text-[#2F8FD0]" },
                   { text: "Live Parent CCTV Access & 100% Child-Proof Environment", bg: "bg-[#E8F5E9]", color: "text-emerald-700" },
+                  { text: "Maria Montessori - India’s National Curriculum Framework for the Foundational Stage (NCF-FS 2022)", bg: "bg-[#E3F1FB]", color: "text-[#2F8FD0]" },
+                  { text: "Smart Futuristic - National Curriculum Framework (NCF-SE 2023) is Reimagining AI and Robotics in Indian Classrooms", bg: "bg-[#E8F5E9]", color: "text-emerald-700" },
                 ].map((item, idx) => (
                   <div
                     key={idx}
@@ -253,9 +255,8 @@ export default function AdmissionPage({
                         type="text"
                         placeholder="e.g. Rohil Sharma"
                         disabled={isLoading}
-                        className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${
-                          errors.name ? "border-red-400" : "border-slate-200/80"
-                        }`}
+                        className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${errors.name ? "border-red-400" : "border-slate-200/80"
+                          }`}
                       />
                     </div>
                     {errors.name && (
@@ -280,9 +281,8 @@ export default function AdmissionPage({
                           type="tel"
                           placeholder="e.g. 9876543210"
                           disabled={isLoading}
-                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${
-                            errors.phone ? "border-red-400" : "border-slate-200/80"
-                          }`}
+                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${errors.phone ? "border-red-400" : "border-slate-200/80"
+                            }`}
                         />
                       </div>
                       {errors.phone && (
@@ -305,9 +305,8 @@ export default function AdmissionPage({
                           type="email"
                           placeholder="name@email.com"
                           disabled={isLoading}
-                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${
-                            errors.email ? "border-red-400" : "border-slate-200/80"
-                          }`}
+                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${errors.email ? "border-red-400" : "border-slate-200/80"
+                            }`}
                         />
                       </div>
                       {errors.email && (
@@ -329,9 +328,8 @@ export default function AdmissionPage({
                           type="text"
                           placeholder="e.g. Bangalore"
                           disabled={isLoading}
-                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${
-                            errors.city ? "border-red-400" : "border-slate-200/80"
-                          }`}
+                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${errors.city ? "border-red-400" : "border-slate-200/80"
+                            }`}
                         />
                       </div>
                       {errors.city && (
@@ -350,9 +348,8 @@ export default function AdmissionPage({
                           type="text"
                           placeholder="e.g. Karnataka"
                           disabled={isLoading}
-                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${
-                            errors.state ? "border-red-400" : "border-slate-200/80"
-                          }`}
+                          className={`w-full bg-[#FAF8F5] border-2 rounded-2xl py-3 pl-11 pr-4 text-sm text-[#0F2040] font-medium placeholder:text-slate-400 focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all ${errors.state ? "border-red-400" : "border-slate-200/80"
+                            }`}
                         />
                       </div>
                       {errors.state && (
@@ -372,12 +369,12 @@ export default function AdmissionPage({
                         disabled={isLoading}
                         className="w-full bg-[#FAF8F5] border-2 border-slate-200/80 rounded-2xl py-3 pl-4 pr-10 text-xs sm:text-sm text-[#0F2040] font-medium focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all appearance-none cursor-pointer"
                       >
-                        <option value="Toddler Playgroup (1.5–2.5 Years)">Toddler Playgroup (1.5 – 2.5 Years)</option>
-                        <option value="Nursery Program (2.5–3.5 Years)">Nursery Program (2.5 – 3.5 Years)</option>
-                        <option value="Kindergarten LKG (3.5–4.5 Years)">Kindergarten LKG (3.5 – 4.5 Years)</option>
-                        <option value="Kindergarten UKG (4.5–6 Years)">Kindergarten UKG (4.5 – 6 Years)</option>
-                        <option value="Full-Day Daycare & Activity Club">Full-Day Daycare & Activity Club</option>
-                        <option value="Mind Lab & Cognitive Development">Mind Lab & Cognitive Development</option>
+                        <option value="Toddler Playgroup (1.5 - 3 Years)">Toddler Playgroup (1.5 - 3 Years)</option>
+                        <option value="Nursery Program (3 - 4 Years)">Nursery Program (3 - 4 Years)</option>
+                        <option value="Kindergarten LKG (4 - 5 Years)">Kindergarten LKG (4 - 5 Years)</option>
+                        <option value="Kindergarten UKG (5 - 6 Years)">Kindergarten UKG (4.5 – 6 Years)</option>
+                        <option value="Full-Day Care & Toddler Club (2 - 8 Years)">Full-Day Care & Toddler Club (2 - 8 Years)</option>
+                        <option value="Smart/Montessori Lab & Cognitive Development (2 - 8 Years)">Smart/Montessori Lab & Cognitive Development (2 - 8 Years)</option>
                       </select>
                       <ChevronDown className="absolute right-4 top-3.5 w-4 h-4 text-slate-400 pointer-events-none group-focus-within:text-[#F65A36]" />
                     </div>
@@ -408,9 +405,8 @@ export default function AdmissionPage({
                     <button
                       type="submit"
                       disabled={isLoading}
-                      className={`w-full bg-[#F65A36] hover:bg-[#E84A26] text-white font-bold py-3.5 sm:py-4 px-8 rounded-full shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5 flex items-center justify-center gap-3 text-sm sm:text-base ${
-                        isLoading ? "opacity-75 cursor-not-allowed hover:translate-y-0" : ""
-                      }`}
+                      className={`w-full bg-[#F65A36] hover:bg-[#E84A26] text-white font-bold py-3.5 sm:py-4 px-8 rounded-full shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5 flex items-center justify-center gap-3 text-sm sm:text-base ${isLoading ? "opacity-75 cursor-not-allowed hover:translate-y-0" : ""
+                        }`}
                     >
                       {isLoading ? (
                         <>

@@ -48,7 +48,7 @@ const faqs = [
 ];
 
 export default function OurStoryRedesign() {
-  const [activeLeader, setActiveLeader] = useState<"both" | "director" | "ceo" | "coo" | "mentor" | "advisors">("both");
+  const [activeLeader, setActiveLeader] = useState<"both" | "director" | "ceo" | "coo" | "mentor" | "advisors" | "operations">("both");
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [newsletterEmail, setNewsletterEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
@@ -571,6 +571,15 @@ export default function OurStoryRedesign() {
                 }`}
             >
               Advisors&apos; Messages
+            </button>
+            <button
+              onClick={() => setActiveLeader("operations")}
+              className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${activeLeader === "operations"
+                ? "bg-[#0F2040] text-white shadow-md"
+                : "bg-white text-slate-600 hover:text-[#0F2040] border border-slate-200/80 shadow-xs"
+                }`}
+            >
+              Head of Operations
             </button>
           </div>
         </div>
@@ -1356,6 +1365,129 @@ export default function OurStoryRedesign() {
           </AnimatePresence>
 
           {/* =========================================================================
+              CARD 7: HEAD OF OPERATIONS' MESSAGE (Mr. Anshul Rajput)
+          ========================================================================= */}
+          <AnimatePresence mode="wait">
+            {(activeLeader === "both" || activeLeader === "operations") && (
+              <motion.div
+                key="operations-anshul-card"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -20 }}
+                transition={{ duration: 0.35 }}
+                className="relative bg-white rounded-3xl sm:rounded-[2.5rem] p-6 sm:p-10 lg:p-14 border border-slate-100 shadow-soft overflow-hidden"
+              >
+                {/* Background Ambient Glows */}
+                <div className="absolute top-0 left-0 w-96 h-96 bg-[#FFEFE6]/60 rounded-full blur-3xl pointer-events-none -z-10" />
+                <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#EBF7F2]/60 rounded-full blur-3xl pointer-events-none -z-10" />
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                  {/* LEFT: Operations Head Portrait Card */}
+                  <div className="lg:col-span-5 flex flex-col items-center">
+                    <div className="relative w-full max-w-[360px] sm:max-w-[390px] rounded-[2.5rem] bg-gradient-to-b from-white via-[#FFF7F2] to-[#FAF8F5] p-4 sm:p-5 border-2 border-white shadow-lg">
+                      <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0F2040] text-white text-[11px] sm:text-xs font-bold shadow-md whitespace-nowrap">
+                        <Building2 className="w-3.5 h-3.5 text-[#F65A36]" />
+                        <span>Head – Operations</span>
+                      </div>
+
+                      <div className="relative w-full aspect-[4/4.8] rounded-[2rem] overflow-hidden bg-slate-100 shadow-inner group">
+                        <Image
+                          src="/assets/anshul rajput.jpeg"
+                          alt="Mr. Anshul Rajput - Head – Operations, Little Cambridge Global"
+                          fill
+                          sizes="(max-width: 768px) 100vw, 400px"
+                          className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#0F2040]/80 via-transparent to-transparent opacity-85" />
+
+                        <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-5 text-white">
+                          <p className="font-outfit text-xl sm:text-2xl font-black tracking-tight leading-tight">
+                            Mr. Anshul Rajput
+                          </p>
+                          <p className="text-xs sm:text-sm text-slate-200 font-medium mt-0.5">
+                            Head – Operations
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="mt-4 pt-3 border-t border-slate-100 px-2 space-y-2">
+                        <p className="text-[12px] sm:text-[13px] font-bold text-[#0F2040] leading-snug">
+                          Little Cambridge Global Preschool &amp; Day Care
+                        </p>
+                        <div className="flex flex-wrap items-center gap-2 pt-1 text-[11px] font-semibold text-slate-500">
+                          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-700">
+                            <ShieldCheck className="w-3 h-3 text-[#F65A36]" />
+                            Safety &amp; Live Security
+                          </span>
+                          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-700">
+                            <Building2 className="w-3 h-3 text-emerald-600" />
+                            Operational Excellence
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* RIGHT: Operations Head Message Body */}
+                  <div className="lg:col-span-7 space-y-5 sm:space-y-6">
+                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFEFE6] border border-[#F65A36]/20 text-[#F65A36] text-xs sm:text-sm font-bold shadow-xs">
+                      <Building2 className="w-3.5 h-3.5 text-[#F65A36]" />
+                      <span>Head of Operations&apos; Message</span>
+                    </div>
+
+                    <div>
+                      <h3 className="font-outfit text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F2040] tracking-tight leading-tight">
+                        Seamless Safety, Modern Resources &amp;{" "}
+                        <span className="text-[#F65A36]">Operational Excellence</span>
+                      </h3>
+                      <p className="mt-2 text-sm sm:text-base font-semibold text-slate-600 italic border-l-2 border-[#F65A36] pl-3">
+                        &ldquo;Our operations team works tirelessly behind the scenes to ensure that every centre provides a seamless, safe, and nurturing environment where both children and parents feel completely at ease.&rdquo;
+                      </p>
+                    </div>
+
+                    <div className="space-y-3.5 text-slate-600 text-sm sm:text-[15px] leading-relaxed font-medium">
+                      <p>
+                        At <strong className="text-[#0F2040] font-bold">Little Cambridge Global Preschool &amp; Day Care</strong>, we believe that a child’s earliest years lay the foundation for lifelong curiosity, confidence, and joy. While our educators bring learning to life in the classroom, our operations team works tirelessly behind the scenes to ensure that every centre provides a seamless, safe, and nurturing environment where both children and parents feel completely at ease.
+                      </p>
+                      <p>
+                        From maintaining the highest standards of safety, hygiene, and live-monitored security to supporting our passionate teachers with modern, Montessori-inspired resources and technology, our focus is on operational excellence in every detail. We understand the immense trust parents place in us when they drop off their little ones each morning—whether for a few hours of play-based discovery or full-day care.
+                      </p>
+                      <p className="font-semibold text-slate-700">
+                        As we continue to grow and strengthen our centres, our commitment remains unwavering: to create warm, well-structured, and joyful spaces where every child can explore freely, build strong values, and thrive at their own pace. Thank you to our dedicated staff, franchise partners, and wonderful parent community for making Little Cambridge a true home away from home.
+                      </p>
+                    </div>
+
+                    {/* Signature Block */}
+                    <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                      <div>
+                        <p className="text-xs uppercase tracking-wider text-slate-400 font-bold">
+                          Warm regards,
+                        </p>
+                        <p className="font-outfit text-lg sm:text-xl font-black text-[#0F2040] mt-0.5">
+                          Mr. Anshul Rajput
+                        </p>
+                        <p className="text-xs sm:text-sm font-bold text-[#F65A36]">
+                          Head – Operations
+                        </p>
+                        <p className="text-[11px] sm:text-xs text-slate-500 font-medium">
+                          Little Cambridge Global Preschool &amp; Day Care
+                        </p>
+                      </div>
+
+                      <Link href="/contact">
+                        <button className="inline-flex items-center gap-2 bg-[#0F2040] hover:bg-[#1a3464] text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-full shadow-soft hover:shadow-md hover:-translate-y-0.5 transition-all self-start sm:self-auto">
+                          <span>Tour Our Facilities</span>
+                          <ArrowRight className="w-3.5 h-3.5 text-[#F65A36]" />
+                        </button>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+
+          {/* =========================================================================
               OUR EXPERT TEACHERS & MENTORS (Matching Screenshot Arched Portrait Cards)
           ========================================================================= */}
           <div className="pt-12">
@@ -1371,7 +1503,7 @@ export default function OurStoryRedesign() {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-4 sm:gap-6">
               {[
                 {
                   name: "Mr. Pankaj Malik",
@@ -1408,6 +1540,12 @@ export default function OurStoryRedesign() {
                   role: "Advisor (ACP Retd., Delhi Police)",
                   image: "/assests/jasbir sing malik.jpeg",
                   theme: "bg-emerald-700 text-white",
+                },
+                {
+                  name: "Mr. Anshul Rajput",
+                  role: "Head – Operations",
+                  image: "/assets/anshul rajput.jpeg",
+                  theme: "bg-[#0F2040] text-white",
                 },
               ].map((member, i) => (
                 <motion.div

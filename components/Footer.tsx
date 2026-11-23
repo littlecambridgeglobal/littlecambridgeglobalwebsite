@@ -21,6 +21,20 @@ const SocialIcon = ({ href, icon, label }: { href: string; icon: React.ReactNode
   </a>
 );
 
+/* Official X (formerly Twitter) Icon */
+const XIcon = ({ className = "h-4 w-4" }: { className?: string }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
+
+/* Official Threads Icon */
+const ThreadsIcon = ({ className = "h-4 w-4" }: { className?: string }) => (
+  <svg viewBox="0 0 192 192" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4384 44.7443 97.3155 44.7443 97.1918 44.745C75.2892 44.745 57.7314 59.8784 55.6599 82.2608C53.3853 106.84 66.8623 128.473 89.2899 133.407C105.783 137.034 121.282 133.056 131.026 122.99C133.567 120.364 133.523 116.148 130.916 113.627C128.291 111.087 124.075 111.13 121.554 113.737C114.288 121.248 102.392 124.167 89.7001 121.378C72.8465 117.671 62.4339 101.433 64.1486 82.8776C65.6599 66.5293 78.4776 54.745 94.8877 54.745C94.9818 54.745 95.0766 54.745 95.1707 54.745C113.398 54.8624 124.639 66.2731 125.86 86.8229C118.665 85.3421 110.887 85.0689 102.585 86.0279C81.8214 88.4287 69.3093 100.323 70.8359 114.889C72.3392 129.231 87.7289 138.411 104.996 136.415C118.669 134.834 128.618 126.702 133.624 116.037C138.647 125.797 147.283 131.259 157.659 130.825C170.892 130.272 179.99 119.213 180.007 103.541C180.027 82.4631 165.73 67.242 144.111 65.4859C140.781 65.2158 137.868 67.669 137.598 70.999C137.328 74.329 139.781 77.2419 143.111 77.512C159.208 78.8194 169.967 89.7719 169.953 103.528C169.943 113.565 164.218 120.366 156.467 120.69C150.151 120.954 144.197 117.069 140.239 109.919C143.344 102.738 144.409 95.2195 141.537 88.9883ZM102.261 126.262C92.7937 127.356 82.4616 122.392 81.3323 111.615C80.2523 101.306 88.9046 95.105 101.442 93.6554C108.625 92.825 115.347 93.266 121.579 94.9458C119.571 113.882 111.455 125.2 102.261 126.262Z" />
+  </svg>
+);
+
 const quickLinks = [
   { name: "Home", href: "/" },
   { name: "Our Story", href: "/ourstory" },
@@ -90,7 +104,7 @@ const Footer = () => {
             <p className="mt-5 max-w-xs text-sm font-medium leading-relaxed">
               At Little Cambridge Global, we believe early years are the foundation of a child&apos;s future.
             </p>
-            <div className="mt-6 flex items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-2.5 sm:gap-3">
               <SocialIcon
                 href="https://www.facebook.com/profile.php?id=61594729036944"
                 icon={<Facebook className="h-4 w-4" />}
@@ -100,6 +114,16 @@ const Footer = () => {
                 href="https://www.instagram.com/littlecambridgeglobalpreschool?psln=Nm4ycXUwcmpnemFs"
                 icon={<Instagram className="h-4 w-4" />}
                 label="Instagram"
+              />
+              <SocialIcon
+                href="https://www.threads.com/@littlecambridgeglobalpreschool"
+                icon={<ThreadsIcon className="h-4 w-4" />}
+                label="Threads"
+              />
+              <SocialIcon
+                href="https://x.com/LCGPreSchool"
+                icon={<XIcon className="h-3.5 w-3.5" />}
+                label="X"
               />
               <SocialIcon
                 href="https://www.linkedin.com/company/little-cambridge-global-preschool-day-care/"

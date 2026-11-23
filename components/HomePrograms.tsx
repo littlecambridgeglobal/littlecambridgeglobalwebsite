@@ -38,13 +38,13 @@ export type ProgramItem = {
 const homeProgramsList: ProgramItem[] = [
   {
     id: "playgroup",
-    title: "Play Group ",
-    ageBadge: "1-3 Years",
+    title: "Toddler Playgroup",
+    ageBadge: "1.5 - 3 Years",
     description:
-      "Fun-based learning through games, music, and activities to develop social skills and confidence.",
+      "Sensory discovery, gentle language immersion, and joyful play-based routines that build initial confidence and social bonds.",
     duration: "Duration : 2.5 Hr",
     image: "/programs/creative_play_lab.jpg",
-    alt: "Play Group Program with kids learning together",
+    alt: "Toddler Playgroup with kids learning and playing together",
     bgHex: "#EEF2FD", // Soft Lavender Purple/Blue
     borderHex: "#D0DCFC",
     clipId: "irregular-clip-1",
@@ -53,12 +53,9 @@ const homeProgramsList: ProgramItem[] = [
   {
     id: "nursery",
     title: "Nursery Program",
-
-
-
-    ageBadge: "3-4 Years",
+    ageBadge: "3 - 4 Years",
     description:
-      "Fun-based learning through games, music, and activities to develop social skills and confidence.",
+      "Hands-on Montessori exploration, phonics readiness, numbers, music, and collaborative curiosity in an active learning environment.",
     duration: "Duration : 2.5 Hr",
     image: "/programs/artists_workshop.jpg",
     alt: "Nursery Program with hands-on activities",
@@ -69,27 +66,27 @@ const homeProgramsList: ProgramItem[] = [
   },
   {
     id: "kindergarten",
-    title: "Kindergarten (LKG) Program",
-    ageBadge: "4-5 Years",
+    title: "Kindergarten LKG",
+    ageBadge: "4 - 5 Years",
     description:
-      "Fun-based learning through games, music, and activities to develop social skills and confidence.",
+      "Foundational literacy, mathematical patterns, logical reasoning, and expressive storytelling with structured motor coordination.",
     duration: "Duration : 2.5 Hr",
     image: "/programs/stem_explorers.jpg",
-    alt: "Kindergarten Program with teacher and kids",
+    alt: "Kindergarten LKG Program with teacher and kids",
     bgHex: "#E2F6ED", // Soft Mint Green
     borderHex: "#C4EED8",
     clipId: "irregular-clip-3",
     borderRadius: "48% 52% 46% 54% / 54% 46% 54% 46%",
   },
   {
-    id: "Kindergarten-Program",
-    title: "Kindergarten (UKG) Program",
-    ageBadge: "5-6 Years",
+    id: "kindergarten-ukg",
+    title: "Kindergarten UKG",
+    ageBadge: "5 - 6 Years",
     description:
-      "A vibrant journey into imaginative painting, clay crafts, rhythm, and expressive story theatrics.",
+      "Advanced phonics fluency, primary school preparedness, creative problem-solving, science discovery, and social poise.",
     duration: "Duration : 2.5 Hr",
     image: "/why_choose_our_school.jpg",
-    alt: "Creative Story and Arts",
+    alt: "Kindergarten UKG Program preparing for formal primary school",
     bgHex: "#F4EEFD", // Soft Lilac Purple
     borderHex: "#E0D4FA",
     clipId: "irregular-clip-2",
@@ -97,19 +94,32 @@ const homeProgramsList: ProgramItem[] = [
   },
   {
     id: "daycare",
-    title: "Day Care & Toddler Club",
-    ageBadge: "1-8 Years",
+    title: "Full-Day Care & Toddler Club",
+    ageBadge: "2 - 8 Years",
     description:
-      "Safe, stimulating ecosystem with sensory play, nutritious routine, and active recreational care.",
-    duration: "Duration : 2.5 Hr",
+      "A secure, nurturing extended-hours haven with wholesome pediatric nutrition, sensory quiet pods, supervised homework, and recreational arts.",
+    duration: "Extended Care: Flexible",
     image: "/programs/storytellers_phonics.jpg",
-    alt: "Day Care and Toddler Club",
+    alt: "Full-Day Care and Toddler Club at Little Cambridge Global",
     bgHex: "#E5F3FD", // Soft Sky Blue
     borderHex: "#C6E4FA",
     clipId: "irregular-clip-1",
     borderRadius: "52% 48% 55% 45% / 48% 52% 48% 52%",
   },
-
+  {
+    id: "smart-lab",
+    title: "Smart/Montessori Lab & Cognitive Development",
+    ageBadge: "2 - 8 Years",
+    description:
+      "Futuristic cognitive thinking, early robotics, sensory-motor Montessori apparatus, AI-aligned reasoning, and tactile puzzle challenges.",
+    duration: "Specialized Lab Sessions",
+    image: "/preschool_clashroom.jpg",
+    alt: "Smart and Montessori Lab with Cognitive Development",
+    bgHex: "#FFEFE6", // Warm Peach / Coral
+    borderHex: "#FDD9C7",
+    clipId: "irregular-clip-3",
+    borderRadius: "50% 50% 45% 55% / 45% 55% 50% 50%",
+  },
 ];
 
 const ProgramCard = ({ program }: { program: ProgramItem }) => (
@@ -155,7 +165,7 @@ const ProgramCard = ({ program }: { program: ProgramItem }) => (
       </span>
 
       {/* Title */}
-      <h3 className="relative z-10 mt-3 font-outfit text-lg font-extrabold leading-tight text-[#0F2040]">
+      <h3 className="relative z-10 mt-3 font-outfit text-base sm:text-lg font-extrabold leading-tight text-[#0F2040] min-h-[44px] flex items-center justify-center">
         {program.title}
       </h3>
 
@@ -186,8 +196,8 @@ export default function HomePrograms() {
   const [pageIndex, setPageIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
-  // Maximum slide pages: 3 (shows items 0-2, 1-3, 2-4)
-  const maxPages = 3;
+  // Maximum slide pages: 4 steps for 6 items on desktop (shows 0-2, 1-3, 2-4, 3-5)
+  const maxPages = homeProgramsList.length - 2;
 
   // Auto-move rotation through program pages
   useEffect(() => {
@@ -317,7 +327,7 @@ export default function HomePrograms() {
 
                 {/* Vertical pagination dots matching screenshot */}
                 <div className="flex flex-col items-center gap-2.5 shrink-0 pl-1">
-                  {[0, 1, 2].map((i) => (
+                  {Array.from({ length: maxPages }).map((_, i) => (
                     <button
                       key={i}
                       type="button"

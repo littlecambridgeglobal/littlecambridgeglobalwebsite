@@ -66,7 +66,7 @@ export default function FranchisePage({
       email: defaultFranchise?.email || "",
       phone: defaultFranchise?.phone || "",
       city: defaultFranchise?.city || "",
-      budget: defaultFranchise?.budget || "Playway (5 to 6 lakh)",
+      budget: defaultFranchise?.budget || "Froebel Play Model ( 5-7 Lakh)",
       property: defaultFranchise?.property || "Yes, I own commercial property",
     },
   });
@@ -310,9 +310,9 @@ export default function FranchisePage({
                           disabled={isLoading}
                           className="w-full bg-[#FAF8F5] border-2 border-slate-200/80 rounded-2xl py-3 pl-11 pr-10 text-xs sm:text-sm text-[#0F2040] font-medium focus:outline-none focus:border-[#F65A36] focus:bg-white focus:ring-4 focus:ring-[#F65A36]/10 transition-all appearance-none cursor-pointer"
                         >
-                          <option value="Playway (5 to 6 lakh)">Playway (₹5–6 Lakh)</option>
-                          <option value="Montessori (6-7 lakh)">Montessori (₹6–12 Lakh)</option>
-                          <option value="Flagship Campus (15+ lakh)">Flagship Campus (₹15+ Lakh)</option>
+                          <option value="Playway (5 to 6 lakh)">Froebel Play Model ( 5-7 Lakh)</option>
+                          <option value="Montessori (6-7 lakh)">Montessori Model (6-8 Lakh)</option>
+                          <option value="Flagship Campus (15+ lakh)">Smart Futuristic Model (7-9 Lakh)</option>
                         </select>
                         <ChevronDown className="absolute right-4 top-3.5 w-4 h-4 text-slate-400 pointer-events-none group-focus-within:text-[#F65A36]" />
                       </div>
@@ -476,7 +476,7 @@ export default function FranchisePage({
                       <TrendingUp className="h-4 w-4" />
                     </span>
                     <span className="text-xs font-extrabold text-[#0F2040]">
-                      40%–50% Projected Annual ROI
+                      50% - 60% Projected Annual ROI
                     </span>
                   </div>
                 </div>
@@ -576,7 +576,7 @@ export default function FranchisePage({
               </div>
 
               <span className="inline-block px-3 py-1 rounded-md bg-white/90 text-amber-800 text-[11px] font-bold mb-3 shadow-2xs">
-                Montessori & Froebel
+                Froebel / Playway, Montessori & Smart Futuristic (Premium Flagship Model)
               </span>
 
               <h3 className="font-outfit font-extrabold text-2xl text-[#0F2040] mb-3">
@@ -639,8 +639,8 @@ export default function FranchisePage({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { title: "Space Requirement", desc: "Min 3,500 sq. ft. covered area up to 10,000 sq. ft. with play zone access." },
-              { title: "Initial Setup", desc: "₹10–12 Lakhs kit-based model, scalable to ₹1 Cr for flagship campuses." },
+              { title: "Space Requirement", desc: " Min 2000 sq. ft - 3000 sq. ft. with play zone access." },
+              { title: "Initial Setup", desc: "5-7 Lakhs to 10-12 Lakhs" },
               { title: "Property Status", desc: "Owned or leased commercial/residential property in prominent hubs." },
               { title: "Agreement Tenure", desc: "5 or 10-year renewable franchise partnership with zero royalties." },
             ].map((item, idx) => (

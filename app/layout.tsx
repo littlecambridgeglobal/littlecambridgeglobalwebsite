@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/newlogo.jpeg',
+        url: '/assets/trademark.jpeg',
         width: 1196,
         height: 896,
         alt: 'Little Cambridge Global Logo',
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     title: 'Little Cambridge Global | Little Steps to Global Success',
     description:
       'A modern space where early learning feels like an adventure. Watch them discover their world with milestone-driven learning pathways, vibrant campuses, and joyful guidance.',
-    images: ['/newlogo.jpeg'],
+    images: ['/assets/trademark.jpeg'],
   },
 }
 
