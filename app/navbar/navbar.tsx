@@ -15,6 +15,7 @@ import {
   LayoutGrid,
   ChevronRight,
   Sparkles,
+  Shapes,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
@@ -71,6 +72,15 @@ const Navbar = () => {
       pillColor: "hover:bg-pastel-lavender-100 hover:text-pastel-lavender-900",
       activeColor: "bg-pastel-lavender-100 text-pastel-lavender-900 font-bold",
       accentDot: "bg-pastel-lavender-500",
+    },
+    {
+      href: "/models",
+      label: "Learning Models",
+      badge: "Tri-Pedagogy",
+      icon: Shapes,
+      pillColor: "hover:bg-pastel-peach-100 hover:text-pastel-peach-900",
+      activeColor: "bg-pastel-peach-100 text-pastel-peach-900 font-bold",
+      accentDot: "bg-pastel-peach-500",
     },
     {
       href: "/#pathways",

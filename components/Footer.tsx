@@ -3,9 +3,10 @@
 import React, { useRef, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, Phone, Facebook, Instagram, Linkedin, Youtube, MapPin, Sparkles } from "lucide-react";
+import { Mail, Phone, Facebook, Instagram, Linkedin, Youtube, MapPin, Sparkles, AtSign } from "lucide-react";
 import logonew from "../public/globalcambridgelogofull.jpeg";
 import { doodleTile, toDataUri } from "./NurturingCarousel";
+
 
 const footerPattern = toDataUri(doodleTile("rgba(15,32,64,0.10)"));
 
@@ -38,6 +39,7 @@ const ThreadsIcon = ({ className = "h-4 w-4" }: { className?: string }) => (
 const quickLinks = [
   { name: "Home", href: "/" },
   { name: "Our Story", href: "/ourstory" },
+  { name: "Learning Models", href: "/models" },
   { name: "Learning Pathways", href: "/#pathways" },
   { name: "Our Locations", href: "/ourlocations" },
   { name: "Partner With Us", href: "/partner" },
@@ -117,7 +119,7 @@ const Footer = () => {
               />
               <SocialIcon
                 href="https://www.threads.com/@littlecambridgeglobalpreschool"
-                icon={<ThreadsIcon className="h-4 w-4" />}
+                icon={<AtSign className="h-4 w-4" />}
                 label="Threads"
               />
               <SocialIcon

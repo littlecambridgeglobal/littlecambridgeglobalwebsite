@@ -17,6 +17,7 @@ import Image from "next/image";
 import Link from "next/link";
 import HeroSlider from "./HeroSlider";
 import NurturingCarousel, { doodleTile, toDataUri } from "./NurturingCarousel";
+import PedagogyModelsSection from "./PedagogyModelsSection";
 import WhyChooseOurSchool from "./WhyChooseOurSchool";
 import OurstorySection from "./OurstorySection"
 import HomePrograms from "./HomePrograms";
@@ -94,6 +95,11 @@ export default function BentoHomepage() {
 
       {/* SECTION 1.5: NURTURING CARD CAROUSEL */}
       <NurturingCarousel />
+
+      {/* SECTION: TRI-PEDAGOGICAL MODELS (Froebel, Montessori, Smart Futuristic) */}
+      <div id="models">
+        <PedagogyModelsSection />
+      </div>
 
       <HomePrograms />
       {/* SECTION: WHY CHOOSE OUR SCHOOL (Screenshot Redesign) */}

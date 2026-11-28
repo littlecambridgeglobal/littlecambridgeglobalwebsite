@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   MapPin,
@@ -15,12 +16,28 @@ import {
   Sparkles,
   Phone,
   Clock,
-  Heart
+  Heart,
+  Landmark,
+  Copy,
+  Check,
+  ShieldCheck,
+  Download,
+  Building2,
+  CreditCard,
+  FileCheck
 } from "lucide-react";
 import { toast } from "sonner";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [copiedField, setCopiedField] = useState<string | null>(null);
+
+  const handleCopy = (text: string, fieldName: string) => {
+    navigator.clipboard.writeText(text);
+    setCopiedField(fieldName);
+    toast.success(`${fieldName} copied to clipboard!`);
+    setTimeout(() => setCopiedField(null), 2500);
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -255,6 +272,220 @@ export default function ContactPage() {
                   <span>Observation of real child-led learning in action</span>
                 </li>
               </ul>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
+          SECTION 3: OFFICIAL BANKING & PAYMENT DETAILS
+      ========================================= */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200/70">
+        <div className="bg-gradient-to-br from-white via-[#F5F9FD] to-white rounded-3xl sm:rounded-[2.5rem] p-6 sm:p-10 lg:p-14 border border-slate-100 shadow-soft overflow-hidden relative">
+          
+          {/* Ambient Glows */}
+          <div className="absolute top-0 right-0 w-96 h-96 bg-[#E0F2FE]/50 rounded-full blur-3xl pointer-events-none -z-10" />
+          <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#FFEFE6]/40 rounded-full blur-3xl pointer-events-none -z-10" />
+
+          {/* Section Header */}
+          <div className="max-w-3xl mb-10">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBF4FE] border border-[#2F8FD0]/30 text-[#0F2040] text-xs font-bold shadow-2xs mb-3">
+              <Landmark className="w-3.5 h-3.5 text-[#2F8FD0]" />
+              <span>Official Company Bank Account</span>
+            </div>
+            <h2 className="font-outfit text-2xl sm:text-3xl lg:text-4xl font-black text-[#0F2040] tracking-tight">
+              Banking Details for Payments & Remittances
+            </h2>
+            <p className="text-slate-600 text-xs sm:text-sm font-medium mt-2 leading-relaxed">
+              For admission fees, monthly tuition, daycare enrollment, and franchise partnership settlements, please use the official verified current account of Little Cambridge Global.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            {/* Left: Interactive Details Table & Copy Cards (7 cols) */}
+            <div className="lg:col-span-7 space-y-4">
+              
+              {/* Account Card */}
+              <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 border border-slate-200/80 shadow-xs space-y-4">
+                
+                {/* Company Name */}
+                <div className="pb-3 border-b border-slate-100">
+                  <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                    Beneficiary / Account Name
+                  </span>
+                  <p className="font-outfit text-base sm:text-lg font-bold text-[#0F2040] mt-0.5">
+                    Little Cambridge Global Preschool and Day Care Private Limited
+                  </p>
+                </div>
+
+                {/* Bank Name & Type */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-3 border-b border-slate-100">
+                  <div>
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                      Bank Name
+                    </span>
+                    <p className="font-outfit text-sm sm:text-base font-bold text-[#0A3B84] mt-0.5 flex items-center gap-2">
+                      <span className="w-2.5 h-2.5 rounded-full bg-[#0A3B84]" />
+                      State Bank of India (SBI)
+                    </p>
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                      Account Type
+                    </span>
+                    <p className="font-outfit text-sm sm:text-base font-bold text-slate-800 mt-0.5">
+                      Current Account
+                    </p>
+                  </div>
+                </div>
+
+                {/* Account Number & IFSC with Copy Buttons */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-3 border-b border-slate-100">
+                  
+                  {/* Account Number */}
+                  <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-3">
+                    <div>
+                      <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 block">
+                        Account Number
+                      </span>
+                      <span className="font-mono text-sm sm:text-base font-black text-[#0F2040] tracking-wide">
+                        45755628715
+                      </span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleCopy("45755628715", "Account Number")}
+                      className={`p-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
+                        copiedField === "Account Number"
+                          ? "bg-emerald-600 text-white shadow-xs"
+                          : "bg-white hover:bg-slate-100 text-[#0F2040] border border-slate-200 shadow-2xs"
+                      }`}
+                      title="Copy Account Number"
+                    >
+                      {copiedField === "Account Number" ? (
+                        <>
+                          <Check className="w-3.5 h-3.5" />
+                          <span className="text-[11px]">Copied</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="w-3.5 h-3.5" />
+                          <span className="text-[11px]">Copy</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  {/* IFSC Code */}
+                  <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-3">
+                    <div>
+                      <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 block">
+                        IFSC Code
+                      </span>
+                      <span className="font-mono text-sm sm:text-base font-black text-[#0F2040] tracking-wider">
+                        SBIN0010269
+                      </span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleCopy("SBIN0010269", "IFSC Code")}
+                      className={`p-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
+                        copiedField === "IFSC Code"
+                          ? "bg-emerald-600 text-white shadow-xs"
+                          : "bg-white hover:bg-slate-100 text-[#0F2040] border border-slate-200 shadow-2xs"
+                      }`}
+                      title="Copy IFSC Code"
+                    >
+                      {copiedField === "IFSC Code" ? (
+                        <>
+                          <Check className="w-3.5 h-3.5" />
+                          <span className="text-[11px]">Copied</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="w-3.5 h-3.5" />
+                          <span className="text-[11px]">Copy</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                </div>
+
+                {/* MICR & Branch */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                  <div>
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                      MICR Code
+                    </span>
+                    <p className="font-mono text-xs sm:text-sm font-bold text-slate-800 mt-0.5">
+                      110002425
+                    </p>
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                      Branch Address
+                    </span>
+                    <p className="text-xs sm:text-sm font-semibold text-slate-800 mt-0.5 leading-snug">
+                      Madhuban Enclave, Preet Vihar, Delhi - 110092
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+
+              {/* Notification Note */}
+              <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200/80 flex items-start gap-3">
+                <ShieldCheck className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
+                <div className="text-xs text-amber-900 font-medium leading-relaxed">
+                  <strong>Important Notice:</strong> After completing the transfer, please share the transaction UTR number or payment screenshot with our accounts team at{" "}
+                  <a href="tel:+917340655077" className="font-bold underline hover:text-amber-950">
+                    +91 734 065 5077
+                  </a>{" "}
+                  or{" "}
+                  <a href="mailto:info@littlecambridgeglobal.com" className="font-bold underline hover:text-amber-950">
+                    info@littlecambridgeglobal.com
+                  </a>{" "}
+                  for instant receipt generation and admission confirmation.
+                </div>
+              </div>
+
+            </div>
+
+            {/* Right: Bank Details Graphic Display (5 cols) */}
+            <div className="lg:col-span-5 flex flex-col items-center">
+              <div className="relative w-full max-w-[380px] rounded-3xl bg-white p-3 sm:p-4 border border-slate-200/80 shadow-soft group hover:shadow-lg transition-all duration-300">
+                <div className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-slate-50 border border-slate-100">
+                  <Image
+                    src="/assests/account_details.jpeg"
+                    alt="Little Cambridge Global - State Bank of India Company Account Details for Payment"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 380px"
+                    className="object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]"
+                    priority
+                  />
+                </div>
+
+                <div className="mt-3.5 px-2 flex items-center justify-between text-xs font-semibold text-slate-600">
+                  <span className="flex items-center gap-1.5">
+                    <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                    Verified Official Account
+                  </span>
+                  <a
+                    href="/assests/account_details.jpeg"
+                    download="Little_Cambridge_Bank_Details.jpeg"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#0F2040] hover:bg-[#1a3464] text-white text-[11px] font-bold transition-colors shadow-2xs"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>Save Image</span>
+                  </a>
+                </div>
+              </div>
             </div>
 
           </div>

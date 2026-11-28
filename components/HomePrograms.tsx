@@ -26,7 +26,6 @@ export type ProgramItem = {
   title: string;
   ageBadge: string;
   description: string;
-  duration: string;
   image: string;
   alt: string;
   bgHex: string;
@@ -42,7 +41,7 @@ const homeProgramsList: ProgramItem[] = [
     ageBadge: "1.5 - 3 Years",
     description:
       "Sensory discovery, gentle language immersion, and joyful play-based routines that build initial confidence and social bonds.",
-    duration: "Duration : 2.5 Hr",
+
     image: "/programs/creative_play_lab.jpg",
     alt: "Toddler Playgroup with kids learning and playing together",
     bgHex: "#EEF2FD", // Soft Lavender Purple/Blue
@@ -56,7 +55,6 @@ const homeProgramsList: ProgramItem[] = [
     ageBadge: "3 - 4 Years",
     description:
       "Hands-on Montessori exploration, phonics readiness, numbers, music, and collaborative curiosity in an active learning environment.",
-    duration: "Duration : 2.5 Hr",
     image: "/programs/artists_workshop.jpg",
     alt: "Nursery Program with hands-on activities",
     bgHex: "#FFF6E5", // Warm Sunshine Yellow
@@ -70,7 +68,6 @@ const homeProgramsList: ProgramItem[] = [
     ageBadge: "4 - 5 Years",
     description:
       "Foundational literacy, mathematical patterns, logical reasoning, and expressive storytelling with structured motor coordination.",
-    duration: "Duration : 2.5 Hr",
     image: "/programs/stem_explorers.jpg",
     alt: "Kindergarten LKG Program with teacher and kids",
     bgHex: "#E2F6ED", // Soft Mint Green
@@ -84,7 +81,6 @@ const homeProgramsList: ProgramItem[] = [
     ageBadge: "5 - 6 Years",
     description:
       "Advanced phonics fluency, primary school preparedness, creative problem-solving, science discovery, and social poise.",
-    duration: "Duration : 2.5 Hr",
     image: "/why_choose_our_school.jpg",
     alt: "Kindergarten UKG Program preparing for formal primary school",
     bgHex: "#F4EEFD", // Soft Lilac Purple
@@ -98,7 +94,6 @@ const homeProgramsList: ProgramItem[] = [
     ageBadge: "2 - 8 Years",
     description:
       "A secure, nurturing extended-hours haven with wholesome pediatric nutrition, sensory quiet pods, supervised homework, and recreational arts.",
-    duration: "Extended Care: Flexible",
     image: "/programs/storytellers_phonics.jpg",
     alt: "Full-Day Care and Toddler Club at Little Cambridge Global",
     bgHex: "#E5F3FD", // Soft Sky Blue
@@ -112,7 +107,6 @@ const homeProgramsList: ProgramItem[] = [
     ageBadge: "2 - 8 Years",
     description:
       "Futuristic cognitive thinking, early robotics, sensory-motor Montessori apparatus, AI-aligned reasoning, and tactile puzzle challenges.",
-    duration: "Specialized Lab Sessions",
     image: "/preschool_clashroom.jpg",
     alt: "Smart and Montessori Lab with Cognitive Development",
     bgHex: "#FFEFE6", // Warm Peach / Coral
@@ -173,11 +167,6 @@ const ProgramCard = ({ program }: { program: ProgramItem }) => (
       <p className="relative z-10 mt-2 px-1 text-xs font-medium leading-relaxed text-slate-600 line-clamp-3">
         {program.description}
       </p>
-
-      {/* Duration badge matching screenshot (NO seats tab) */}
-      <span className="relative z-10 mt-3 inline-flex items-center rounded-md bg-white/85 px-3 py-1 text-[11px] font-bold text-slate-600 shadow-xs">
-        {program.duration}
-      </span>
     </div>
 
     {/* Arrow circular button sitting at bottom center */}
