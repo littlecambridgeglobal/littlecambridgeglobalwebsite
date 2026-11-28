@@ -738,7 +738,7 @@ export default function OurStoryRedesign() {
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#FFEFE6]/60 rounded-full blur-3xl pointer-events-none -z-10" />
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12\">
-                  {/* Content on Left for alternating flow */}
+                  {/* CEO message on the left; portrait on the right at desktop sizes */}
                   <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-1">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBF5FF] border border-[#2F8FD0]/20 text-[#1B6CA8] text-xs sm:text-sm font-bold shadow-xs">
                       <Globe2 className="w-3.5 h-3.5 text-[#2F8FD0]" />
@@ -872,7 +872,7 @@ export default function OurStoryRedesign() {
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                   {/* LEFT: COO Portrait Card */}
-                  <div className="lg:col-span-5 flex flex-col items-center">
+                  <div className="lg:col-span-5 flex flex-col items-center order-1 lg:order-1">
                     <div className="relative w-full max-w-[360px] sm:max-w-[390px] rounded-[2.5rem] bg-gradient-to-b from-white via-[#F2FAF6] to-[#FAF8F5] p-4 sm:p-5 border-2 border-white shadow-lg">
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0F2040] text-white text-[11px] sm:text-xs font-bold shadow-md whitespace-nowrap">
                         <Building2 className="w-3.5 h-3.5 text-emerald-400" />
@@ -918,7 +918,7 @@ export default function OurStoryRedesign() {
                   </div>
 
                   {/* RIGHT: COO Message Body */}
-                  <div className="lg:col-span-7 space-y-5 sm:space-y-6">
+                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-2">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBF7F2] border border-emerald-500/20 text-[#1D7A56] text-xs sm:text-sm font-bold shadow-xs">
                       <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
                       <span>Chief Operating Officer&apos;s Message</span>
@@ -997,8 +997,8 @@ export default function OurStoryRedesign() {
                 <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#EBF7F2]/60 rounded-full blur-3xl pointer-events-none -z-10" />
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                  {/* LEFT: Operations Head Portrait Card */}
-                  <div className="lg:col-span-5 flex flex-col items-center">
+                  {/* RIGHT: Operations Head Portrait Card */}
+                  <div className="lg:col-span-5 flex flex-col items-center order-1 lg:order-2">
                     <div className="relative w-full max-w-[360px] sm:max-w-[390px] rounded-[2.5rem] bg-gradient-to-b from-white via-[#FFF7F2] to-[#FAF8F5] p-4 sm:p-5 border-2 border-white shadow-lg">
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0F2040] text-white text-[11px] sm:text-xs font-bold shadow-md whitespace-nowrap">
                         <Building2 className="w-3.5 h-3.5 text-[#F65A36]" />
@@ -1043,8 +1043,8 @@ export default function OurStoryRedesign() {
                     </div>
                   </div>
 
-                  {/* RIGHT: Operations Head Message Body */}
-                  <div className="lg:col-span-7 space-y-5 sm:space-y-6">
+                  {/* LEFT: Operations Head Message Body */}
+                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-1">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFEFE6] border border-[#F65A36]/20 text-[#F65A36] text-xs sm:text-sm font-bold shadow-xs">
                       <Building2 className="w-3.5 h-3.5 text-[#F65A36]" />
                       <span>Head of Operations&apos; Message</span>
@@ -1120,8 +1120,8 @@ export default function OurStoryRedesign() {
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#F0F8FF]/70 rounded-full blur-3xl pointer-events-none -z-10" />
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 ">
-                  {/* Content on Left for alternating flow */}
-                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-1">
+                  {/* RIGHT: Mentor message body */}
+                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-2">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFEFE6] border border-[#F65A36]/20 text-[#F65A36] text-xs sm:text-sm font-bold shadow-xs">
                       <Compass className="w-3.5 h-3.5 text-[#F65A36]" />
                       <span>Message from the Mentor</span>
@@ -1185,8 +1185,8 @@ export default function OurStoryRedesign() {
                     </div>
                   </div>
 
-                  {/* RIGHT: Mentor Portrait Card */}
-                  <div className="lg:col-span-5 flex mt-6 flex-col items-center order-1 lg:order-2">
+                  {/* LEFT: Mentor Portrait Card */}
+                  <div className="lg:col-span-5 flex mt-6 flex-col items-center order-1 lg:order-1">
                     <div className="relative w-full max-w-[360px] sm:max-w-[390px] rounded-[2.5rem] bg-gradient-to-b from-white via-[#FFF7F2] to-[#FAF8F5] p-4 sm:p-5 border-2 border-white shadow-lg">
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0F2040] text-white text-[11px] sm:text-xs font-bold shadow-md whitespace-nowrap">
                         <Compass className="w-3.5 h-3.5 text-[#F65A36]" />
@@ -1253,8 +1253,8 @@ export default function OurStoryRedesign() {
                 <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#F0F8FF]/70 rounded-full blur-3xl pointer-events-none -z-10" />
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                  {/* LEFT: Advisor Portrait Card */}
-                  <div className="lg:col-span-5 flex flex-col items-center">
+                  {/* RIGHT: Advisor Portrait Card */}
+                  <div className="lg:col-span-5 flex flex-col items-center order-1 lg:order-2">
                     <div className="relative w-full max-w-[360px] sm:max-w-[390px] rounded-[2.5rem] bg-gradient-to-b from-white via-[#FFF7F2] to-[#FAF8F5] p-4 sm:p-5 border-2 border-white shadow-lg">
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0F2040] text-white text-[11px] sm:text-xs font-bold shadow-md whitespace-nowrap">
                         <ShieldCheck className="w-3.5 h-3.5 text-[#F65A36]" />
@@ -1299,8 +1299,8 @@ export default function OurStoryRedesign() {
                     </div>
                   </div>
 
-                  {/* RIGHT: Advisor Message Body */}
-                  <div className="lg:col-span-7 space-y-5 sm:space-y-6">
+                  {/* LEFT: Advisor Message Body */}
+                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-1">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFEFE6] border border-[#F65A36]/20 text-[#F65A36] text-xs sm:text-sm font-bold shadow-xs">
                       <ShieldCheck className="w-3.5 h-3.5 text-[#F65A36]" />
                       <span>Advisor&apos;s Message</span>
@@ -1376,8 +1376,8 @@ export default function OurStoryRedesign() {
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#FFEFE6]/60 rounded-full blur-3xl pointer-events-none -z-10" />
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                  {/* LEFT: Advisor Message Body (Col 7, order-2 lg:order-1) */}
-                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-1">
+                  {/* RIGHT: Advisor Message Body */}
+                  <div className="lg:col-span-7 space-y-5 sm:space-y-6 order-2 lg:order-2">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBF7F2] border border-emerald-500/20 text-[#1D7A56] text-xs sm:text-sm font-bold shadow-xs">
                       <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
                       <span>Advisor&apos;s Message</span>
@@ -1437,8 +1437,8 @@ export default function OurStoryRedesign() {
                     </div>
                   </div>
 
-                  {/* RIGHT: Advisor Portrait Card (Col 5, order-1 lg:order-2) */}
-                  <div className="lg:col-span-5 flex mt-6 flex-col items-center order-1 lg:order-2">
+                  {/* LEFT: Advisor Portrait Card */}
+                  <div className="lg:col-span-5 flex mt-6 flex-col items-center order-1 lg:order-1">
                     <div className="relative w-full max-w-[360px] sm:max-w-[390px] rounded-[2.5rem] bg-gradient-to-b from-white via-[#F2FAF6] to-[#FAF8F5] p-4 sm:p-5 border-2 border-white shadow-lg">
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0F2040] text-white text-[11px] sm:text-xs font-bold shadow-md whitespace-nowrap">
                         <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />

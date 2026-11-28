@@ -130,7 +130,7 @@ export default function ModelsOverviewPage() {
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <a
-            href="/assets/Little_Cambridge_Global_Preschool_Brochure (1).pdf"
+            href="/assests/Little Cambridge Global Preschool Brochure.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-bold text-[#0F2040] hover:bg-slate-50 transition-colors shadow-xs"

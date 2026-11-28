@@ -278,7 +278,7 @@ export default function PedagogyModelsSection() {
               <ChevronRight className="w-4 h-4 text-[#FDB813]" />
             </Link>
             <a
-              href="/assets/Little_Cambridge_Global_Preschool_Brochure (1).pdf"
+              href="/assests/Little Cambridge Global Preschool Brochure.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-[#0F2040] font-outfit text-xs sm:text-sm font-bold transition-all text-center"
