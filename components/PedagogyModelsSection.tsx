@@ -13,12 +13,14 @@ import {
   Brain,
   ChevronRight,
   Shapes,
+  Coins,
 } from "lucide-react";
 
 interface ModelCard {
   id: string;
   pillar: string;
   title: string;
+  investment: string;
   image: string;
   imageAlt: string;
   subtitle: string;
@@ -39,38 +41,48 @@ interface ModelCard {
 const modelsData: ModelCard[] = [
   {
     id: "froebel",
-    pillar: "Pillar 01",
-    title: "Froebel Play School Model",
-    image: "/programs/creative_play_lab.jpg",
-    imageAlt: "Children building colorful shapes together in a bright classroom",
+    pillar: "Model 01",
+    title: "Froebel / Playway Model",
+    investment: "Investment: ₹ 5 – 7 Lakh",
+    image: "/assests/frobel_model_School.jpeg",
+    imageAlt: "Little Cambridge Global Preschool & Day Care - Froebel / Playway School campus",
     subtitle: "Heart & Imagination",
-    badge: "Origin of Kindergarten",
+    badge: "Play-Based Discovery",
     badgeColor: "bg-[#FFF2EE] text-[#F65A36] border-[#F65A36]/30",
     themeColor: "#F65A36",
     accentBg: "from-[#FFF6F2] via-white to-[#FFF0EA]",
     borderHover: "hover:border-[#F65A36]/50 group-hover:shadow-[0_12px_32px_rgba(246,90,54,0.12)]",
     icon: <Shapes className="w-6 h-6 text-[#F65A36]" />,
     href: "/models/froebel",
-    tagline: "Play as the serious, joyful work of childhood",
-    quote: "Children discover universal patterns of mathematics, symmetry, and harmony through self-directed creative activity.",
+    tagline: "Purposeful play, geometric Gifts & Occupations",
+    quote:
+      "Founded on the pioneering work of Friedrich Froebel — the creator of the world's first Kindergarten. Children discover universal patterns of mathematics, symmetry, and harmony through self-directed creative activity.",
     coreHighlights: [
-      "Froebel's 10 Wooden Gifts (Spheres, Cubes, Parquetry)",
+      "Froebel's 'Gifts' (Structured Play: Spheres, Divided Cubes, Parquetry)",
       "Forms of Life, Knowledge & Beauty",
-      "Tactile Craft & Origami Occupations",
-      "Outdoor Garden & Rhythm Circles",
+      "Froebel's 'Occupations' (Clay, Paper Weaving, Origami)",
+      "Mother Songs, Movement Circles & Outdoor Kindergarten Patch",
     ],
     signatureFeatures: [
-      { label: "Gifts & Symmetry", desc: "Sequenced wooden solids teaching fractions & volume intuitively" },
-      { label: "Garden Pedagogy", desc: "Tending real herb & flower patches in the outdoor kindergarten" },
+      {
+        label: "Gifts & Symmetry",
+        desc: "Carefully sequenced wooden solids intuitively teaching fractions, balance & spatial volume",
+      },
+      {
+        label: "Garden Pedagogy",
+        desc: "Every child tends real herbs and flowers in our outdoor Kindergarten patch",
+      },
     ],
-    outcome: "Spatial reasoning, deep empathy, collaborative bonding & reverence for living nature.",
+    outcome:
+      "Extraordinary spatial reasoning, collaborative communication, emotional warmth, and an enduring love for nature and artistic expression.",
   },
   {
     id: "montessori",
-    pillar: "Pillar 02",
-    title: "Montessori Preschool Model",
-    image: "/programs/storytellers_phonics.jpg",
-    imageAlt: "Children exploring books and early literacy together",
+    pillar: "Model 02",
+    title: "Montessori Model",
+    investment: "Investment: ₹ 6 – 8 Lakh",
+    image: "/assests/montessori_model.jpeg",
+    imageAlt: "Little Cambridge Global Preschool & Day Care - Montessori Lab and sensorial apparatus",
     subtitle: "Focus & Independence",
     badge: "Scientific Prepared Studio",
     badgeColor: "bg-[#EFF8FF] text-[#0284C7] border-[#0284C7]/30",
@@ -79,47 +91,64 @@ const modelsData: ModelCard[] = [
     borderHover: "hover:border-[#0284C7]/50 group-hover:shadow-[0_12px_32px_rgba(2,132,199,0.12)]",
     icon: <Brain className="w-6 h-6 text-[#0284C7]" />,
     href: "/models/montessori",
-    tagline: "Uninterrupted cycles & self-correcting mastery",
-    quote: "Sunlit studios with child-sized wooden shelving and natural materials aligned with developmental sensitive periods.",
+    tagline: "Prepared environments & self-paced mastery",
+    quote:
+      "Inspired by Dr. Maria Montessori's scientific observation of human development. Child-sized wooden shelving, natural materials, and uninterrupted work cycles aligned with sensitive periods.",
     coreHighlights: [
-      "5 Core Prepared Zones (Practical Life to Cosmic)",
-      "Self-Correcting 'Control of Error' Materials",
-      "Pink Tower & Golden Bead Decimal Math",
-      "Tactile Sandpaper Phonics & Metal Insets",
+      "5 Core Montessori Zones (Practical Life to Cosmic Studies)",
+      "Self-Correcting Motor Skills Materials (Zero Fear of Error)",
+      "Pink Tower, Brown Stair & Seguin Boards",
+      "Tactile Sandpaper Phonics & Golden Bead Decimal Mathematics",
     ],
     signatureFeatures: [
-      { label: "Control of Error", desc: "Self-correcting apparatus lets children learn fearlessly without adult judgment" },
-      { label: "Uninterrupted Flow", desc: "Dedicated work cycles fostering long-span focus & intrinsic stamina" },
+      {
+        label: "Self-Correction",
+        desc: "Every material is self-correcting, allowing children to spot and fix mistakes independently",
+      },
+      {
+        label: "Executive Focus",
+        desc: "Uninterrupted work cycles fostering long-span concentration and real-world self-care habits",
+      },
     ],
-    outcome: "Executive concentration, fine-motor precision, intrinsic confidence & self-reliance.",
+    outcome:
+      "Deep concentration, fine-motor precision, intrinsic motivation, and real-world self-care habits.",
   },
   {
     id: "smart-futuristic",
-    pillar: "Pillar 03",
-    title: "Smart Futuristic Preschool Model",
-    image: "/programs/stem_explorers.jpg",
-    imageAlt: "Children exploring science materials together in a classroom",
+    pillar: "Model 03",
+    title: "Smart Futuristic Model",
+    investment: "Investment: ₹ 7 – 9 Lakh",
+    image: "/assests/smart_futuristic.jpeg",
+    imageAlt: "Little Cambridge Global Preschool & Day Care - Smart Lab with robots and interactive projection",
     subtitle: "Curiosity & Future Readiness",
-    badge: "Workforce of the 2040s",
+    badge: "Screen-Free STEAM Innovation",
     badgeColor: "bg-[#ECFDF5] text-[#059669] border-[#059669]/30",
     themeColor: "#059669",
     accentBg: "from-[#F0FDF4] via-white to-[#E7F8F0]",
     borderHover: "hover:border-[#059669]/50 group-hover:shadow-[0_12px_32px_rgba(5,150,105,0.12)]",
     icon: <Bot className="w-6 h-6 text-[#059669]" />,
     href: "/models/smart-futuristic",
-    tagline: "Ethical, screen-free robotics & AI-safe campus",
-    quote: "Preparing young minds for a rapidly changing world through tactile coding, STEAM tinkering, and intelligent wellness infrastructure.",
+    tagline: "Screen-free coding bots & interactive STEAM labs",
+    quote:
+      "Today's preschoolers will graduate into the workforce of the 2040s. Prepares young minds through ethical screen-free technology, early design thinking, sustainability labs, and intelligent campus safety.",
     coreHighlights: [
-      "Tactile Wooden Floor Coding Bots (No screens)",
-      "Maker Studio: Magnetic Circuits & Wind Tunnels",
+      "Tactile Coding Bots (Physical wooden directional floor tiles)",
+      "Maker & Tinkering Studio: Safe Magnetic Circuits & Wind-Tunnels",
       "Interactive Full-Body Kinetic Projection Walls",
-      "AI Safety, RFID Access & True HEPA H13 Air",
+      "Smart Campus: AI Safety, HEPA PM2.5 Air & Smart Board AR App",
     ],
     signatureFeatures: [
-      { label: "Zero Passive Screens", desc: "Zero tablet or TV sitting; all tech is collaborative, tactile & kinesthetic" },
-      { label: "Eco-Scientists", desc: "Solar-powered stations and water-conservation experiments for SDG awareness" },
+      {
+        label: "Zero Passive Screens",
+        desc: "Children never sit passively in front of tablets or TVs; all tech is collaborative & kinesthetic",
+      },
+      {
+        label: "Eco-Scientists",
+        desc: "Solar-powered garden stations and water-conservation experiments instilling UN SDG values",
+      },
     ],
-    outcome: "Computational logic, design engineering, ethical adaptability & 360° health security.",
+    outcome:
+      "Computational thinking, design engineering, global citizenship, and 100% clinically safe campus environment.",
   },
 ];
 
@@ -134,17 +163,21 @@ export default function PedagogyModelsSection() {
 
       {/* Header */}
       <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-16">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFF5EE] border border-[#F65A36]/20 text-[#F65A36] text-xs font-bold tracking-wide uppercase shadow-xs mb-4">
+          <span>Exclusive Tri-Pedagogical Framework</span>
+        </div>
 
-        <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-black text-[#0F2040] tracking-tight leading-tight">
-          Three World-Renowned Models. <br />
-        </h2>
 
-        <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-          Rather than forcing children into a rigid single mold, Little Cambridge harmonizes
-          soulful creativity, scientific independence, and forward-looking agility across three interconnected pillars.
+
+        <p className="mt-3 font-outfit text-sm sm:text-base font-bold text-[#F65A36]">
+          &ldquo;Global standards, joyful beginnings, limitless futures&rdquo;
         </p>
 
-        {/* Quick Tab Switcher for Mobile / Quick Access */}
+        <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
+          Nurturing curious, compassionate, and future-ready learners (<strong>Ages 1 Year to 6 Years</strong>) through an exclusive tri-pedagogical framework uniting three world-renowned educational philosophies.
+        </p>
+
+        {/* Quick Tab Switcher */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
           {modelsData.map((m) => {
             const isSelected = activeModelId === m.id;
@@ -157,7 +190,7 @@ export default function PedagogyModelsSection() {
                   : "bg-white text-slate-600 border-slate-200/80 hover:bg-slate-50"
                   }`}
               >
-                <span>{m.title.split(" ")[0]} Model</span>
+                <span>{m.title}</span>
                 {isSelected && <span className="w-1.5 h-1.5 rounded-full bg-[#F65A36]" />}
               </button>
             );
@@ -186,32 +219,54 @@ export default function PedagogyModelsSection() {
                 borderColor: isSelected ? model.themeColor : undefined,
               }}
             >
-              {/* Image-led card header with details revealed on hover/focus */}
-              <div className="relative h-56 sm:h-60 overflow-hidden">
-                <Image src={model.image} alt={model.imageAlt} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07152D]/80 via-[#07152D]/10 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-                  <div className="flex items-center justify-between gap-2 mb-2">
-                    <span
-                      className={`inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-extrabold border ${model.badgeColor}`}
-                    >
-                      {model.badge}
-                    </span>
-                    <span className="text-[10px] font-bold tracking-wider uppercase text-white/75">
-                      {model.pillar}
-                    </span>
-                  </div>
-                  <h3 className="font-outfit text-xl font-bold leading-snug">{model.title}</h3>
-                  <p className="text-xs font-bold text-white/80 uppercase tracking-wide mt-1">{model.subtitle}</p>
+              {/* Image-led card header */}
+              <div className="relative h-60 sm:h-64 overflow-hidden">
+                <Image
+                  src={model.image}
+                  alt={model.imageAlt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07152D]/90 via-[#07152D]/20 to-transparent" />
+
+                {/* Top Badges */}
+                <div className="absolute inset-x-0 top-0 p-4 flex items-center justify-between gap-2 z-10">
+                  <span
+                    className={`inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-extrabold border ${model.badgeColor}`}
+                  >
+                    {model.badge}
+                  </span>
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] font-extrabold text-[#0F2040] shadow-xs">
+                    <Coins className="w-3 h-3 text-[#F65A36]" />
+                    {model.investment}
+                  </span>
                 </div>
-                <div className="absolute inset-0 flex flex-col justify-end p-6 bg-[#0F2040]/90 text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
-                  <p className="text-xs font-extrabold uppercase tracking-widest" style={{ color: model.themeColor }}>{model.subtitle}</p>
-                  <p className="font-outfit text-xl font-bold mt-2">{model.tagline}</p>
-                  <p className="text-sm leading-relaxed text-white/80 mt-3">{model.quote}</p>
+
+                {/* Bottom Overlay Title */}
+                <div className="absolute inset-x-0 bottom-0 p-5 text-white z-10">
+                  <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#FDB813]">
+                    {model.pillar} • {model.subtitle}
+                  </p>
+                  <h3 className="font-outfit text-xl font-bold leading-snug mt-0.5">
+                    {model.title}
+                  </h3>
+                </div>
+
+                {/* Hover Reveal Card */}
+                <div className="absolute inset-0 flex flex-col justify-end p-6 bg-[#0F2040]/95 text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100 z-20">
+                  <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#FDB813]">
+                    {model.investment}
+                  </span>
+                  <p className="font-outfit text-lg font-bold mt-1">{model.tagline}</p>
+                  <p className="text-xs leading-relaxed text-white/85 mt-2 line-clamp-4">
+                    {model.quote}
+                  </p>
                 </div>
               </div>
 
-              <div className="p-6 sm:p-7 flex flex-col justify-between flex-1">
+              {/* Card Body */}
+              <div className="p-6 flex flex-col justify-between flex-1">
                 <div>
                   <div className="space-y-2 mb-4">
                     <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
@@ -228,27 +283,27 @@ export default function PedagogyModelsSection() {
                     ))}
                   </div>
                 </div>
-              </div>
 
-              {/* Card Bottom CTA */}
-              <div className="pt-4 mt-4 border-t border-slate-200/60 flex flex-col gap-2.5">
-                <div className="bg-white/80 rounded-xl p-2.5 border border-slate-200/50">
-                  <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">
-                    Developmental Outcome
-                  </p>
-                  <p className="text-[11px] text-slate-700 font-medium leading-relaxed">
-                    {model.outcome}
-                  </p>
+                {/* Card Bottom CTA */}
+                <div className="pt-4 mt-2 border-t border-slate-100 flex flex-col gap-2.5">
+                  <div className="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">
+                      Developmental Outcome
+                    </p>
+                    <p className="text-[11px] text-slate-700 font-medium leading-relaxed">
+                      {model.outcome}
+                    </p>
+                  </div>
+
+                  <Link
+                    href={model.href}
+                    className="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl font-outfit text-xs sm:text-sm font-bold text-white transition-all duration-200 shadow-sm hover:shadow-md group/btn"
+                    style={{ backgroundColor: model.themeColor }}
+                  >
+                    <span>Explore {model.title}</span>
+                    <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
+                  </Link>
                 </div>
-
-                <Link
-                  href={model.href}
-                  className="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl font-outfit text-xs sm:text-sm font-bold text-white transition-all duration-200 shadow-sm hover:shadow-md group/btn"
-                  style={{ backgroundColor: model.themeColor }}
-                >
-                  <span>Explore {model.title.split(" ")[0]} Model</span>
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
-                </Link>
               </div>
             </motion.div>
           );
@@ -266,8 +321,19 @@ export default function PedagogyModelsSection() {
               </h4>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-              Most preschools rely solely on a single rigid methodology. By synthesizing <strong>Froebel</strong> (Heart & Imagination), <strong>Montessori</strong> (Focus & Independence), and <strong>Smart Futuristic</strong> (Curiosity & 2040s Readiness), every learning style thrives naturally.
+              Most preschools rely on a single methodology. By integrating three complementary approaches, every learning style thrives:
             </p>
+            <ul className="mt-2 space-y-1 text-xs text-slate-600 font-medium">
+              <li>
+                • <strong>Heart & Imagination (Froebel):</strong> Cultivates empathy, music, storytelling, collaborative block building, and reverence for the living earth.
+              </li>
+              <li>
+                • <strong>Focus & Independence (Montessori):</strong> Builds deep concentration, fine-motor precision, intrinsic motivation, and real-world self-care habits.
+              </li>
+              <li>
+                • <strong>Curiosity & Future Readiness (Smart Futuristic):</strong> Introduces computational thinking, design engineering, and global citizenship without passive screen time.
+              </li>
+            </ul>
           </div>
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
             <Link
@@ -284,7 +350,7 @@ export default function PedagogyModelsSection() {
               className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-[#0F2040] font-outfit text-xs sm:text-sm font-bold transition-all text-center"
             >
               <BookOpen className="w-4 h-4 text-[#F65A36]" />
-              <span>View Prospectus PDF</span>
+              <span>Download Official Brochure PDF</span>
             </a>
           </div>
         </div>

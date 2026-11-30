@@ -23,6 +23,7 @@ import {
   ChevronRight,
   Download,
   BookOpen,
+  Coins,
 } from "lucide-react";
 
 export default function FroebelModelPage() {
@@ -31,25 +32,25 @@ export default function FroebelModelPage() {
 
   const giftsBreakdown = {
     life: {
-      title: "Forms of Life (Real-World Architecture)",
-      desc: "Children construct buildings, bridges, furniture, and familiar objects from everyday life, connecting mathematical blocks with their tangible world.",
-      apparatus: "Gifts 3, 4, 5 & 6 (Divided architectural cubes, prisms & plinths)",
+      title: "Forms of Life: Real-World Architecture",
+      desc: "Building houses, bridges, towers, and familiar objects from everyday life. Children connect tactile geometrical blocks directly with tangible physical architecture.",
+      apparatus: "Gifts 3, 4, 5 & 6 (Divided architectural cubes, oblong plinths & prisms)",
       skills: "Spatial orientation, architectural balance, structural stability & imaginative storytelling.",
-      badge: "Real-World Exploration",
+      badge: "Everyday Architecture",
     },
     knowledge: {
-      title: "Forms of Knowledge (Mathematical & Geometric Intuition)",
-      desc: "Through hands-on block play, children intuitively grasp halves, quarters, symmetry, volume, fractions, and balance long before learning abstract symbols.",
+      title: "Forms of Knowledge: Intuitive Mathematics",
+      desc: "Exploring fractions, symmetry, balance, and spatial volume intuitively long before learning abstract symbols or rote formulas.",
       apparatus: "Gifts 1 to 6 (Spheres, cylinders, cubes, divided fractions)",
-      skills: "Early arithmetic intuition, fraction concepts, tactile volume comprehension, algebraic foundation.",
-      badge: "Concrete Math",
+      skills: "Arithmetic intuition, tactile fractions, volumetric balance & geometric reasoning.",
+      badge: "Tactile Mathematics",
     },
     beauty: {
-      title: "Forms of Beauty (Kaleidoscopic Symmetry & Art)",
-      desc: "Arranging parquetry tiles, colored rings, and wooden tablets into rhythmic, rotating mandalas and symmetrical patterns that celebrate geometric harmony.",
-      apparatus: "Gifts 7, 8, 9 & 10 (Parquetry tiles, wooden rings, sticks, and points)",
+      title: "Forms of Beauty: Kaleidoscopic Symmetry & Art",
+      desc: "Creating kaleidoscopic mandalas, radial designs, and rhythmic rotating geometric patterns celebrating visual and artistic harmony.",
+      apparatus: "Gifts 7, 8, 9 & 10 (Parquetry tiles, colored rings, sticks, and points)",
       skills: "Radial symmetry, aesthetic design, pattern recognition, and fine motor precision.",
-      badge: "Aesthetic Design",
+      badge: "Artistic Harmony",
     },
   };
 
@@ -57,20 +58,23 @@ export default function FroebelModelPage() {
     {
       title: "Tactile Craft Workshops",
       icon: <Palette className="w-5 h-5 text-[#F65A36]" />,
-      summary: "Children transform raw materials into lasting creations through clay modeling, paper weaving, origami folding, and wood-stick construction.",
-      skills: "Fine motor finger dexterity, bilateral hand coordination, patience, and 3D sculpting sense.",
+      summary:
+        "Open-ended artistic workshops where children transform raw materials into lasting creations: clay modeling, paper weaving, origami folding, and wood-stick construction.",
+      skills: "Fine-motor finger dexterity, bilateral coordination, patience, and 3D sculpting sense.",
     },
     {
-      title: "Mother Songs & Movement Circles",
+      title: "Mother Songs & Movement",
       icon: <Music className="w-5 h-5 text-[#FDB813]" />,
-      summary: "Daily rhythm circles, rhythmic finger-plays, folk melodies, and storytelling that enrich emotional expression, phonetic musicality, and group harmony.",
-      skills: "Phonetic rhythm, expressive language, empathetic social bonding, body awareness.",
+      summary:
+        "Rhythm circles, finger-plays, and storytelling that enrich language, phonetic musicality, and warm social bonding among peers.",
+      skills: "Phonetic rhythm, expressive language, empathetic social bonding, and gross-motor harmony.",
     },
     {
       title: "Garden Pedagogy (Kindergarten Patch)",
       icon: <Flower2 className="w-5 h-5 text-[#10B981]" />,
-      summary: "Following Froebel's core tenet of the 'Children’s Garden,' every child tends real herb beds, flowering pots, and soil in our outdoor nature patch.",
-      skills: "Reverence for living earth, botanical observation, sensory grounding, ecological responsibility.",
+      summary:
+        "Every child tends to real herbs and flowers in our outdoor Kindergarten patch, experiencing nature connection hands-in-dirt.",
+      skills: "Reverence for living earth, botanical observation, sensory grounding, and ecological responsibility.",
     },
   ];
 
@@ -89,9 +93,9 @@ export default function FroebelModelPage() {
             <span>Back to All Models</span>
           </Link>
           <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-            <span>Pedagogical Pillar I</span>
+            <span>Pedagogical Model 01</span>
             <span className="text-slate-300">•</span>
-            <span className="text-[#F65A36]">Froebel Play Model</span>
+            <span className="text-[#F65A36]">Froebel / Playway Model</span>
           </div>
         </div>
       </div>
@@ -103,21 +107,27 @@ export default function FroebelModelPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFF2EE] border border-[#F65A36]/30 text-[#F65A36] text-xs font-extrabold uppercase tracking-wide">
-              <Shapes className="w-4 h-4" />
-              <span>Pedagogical Pillar I • Friedrich Froebel Heritage</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FFF2EE] border border-[#F65A36]/30 text-[#F65A36] text-xs font-extrabold uppercase tracking-wide">
+                <Shapes className="w-4 h-4" />
+                <span>Pedagogical Pillar I • Friedrich Froebel Heritage</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-[#0F2040] text-xs font-extrabold shadow-2xs">
+                <Coins className="w-3.5 h-3.5 text-[#F65A36]" />
+                <span>Investment : ₹ 5 - 7 Lakh</span>
+              </span>
             </div>
 
             <h1 className="font-outfit text-3xl sm:text-5xl lg:text-6xl font-black text-[#0F2040] tracking-tight leading-tight">
-              The Froebel Play School Model
+              Froebel / Playway Model
             </h1>
 
             <p className="font-outfit text-lg sm:text-xl font-bold text-[#F65A36]">
               &ldquo;Where Play is the Serious, Joyful Work of Childhood&rdquo;
             </p>
 
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-              Founded on the pioneering work of <strong>Friedrich Froebel</strong>—the visionary creator of the world&apos;s first Kindergarten (&ldquo;Children&apos;s Garden&rdquo;) in 1837. Rather than forced memorization, children discover universal laws of mathematics, geometry, symmetry, and nature through purposeful, hands-on creative activity.
+            <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+              Founded on the pioneering work of <strong>Friedrich Froebel</strong> — The creator of the world&apos;s first Kindergarten (&ldquo;Children&apos;s Garden&rdquo;). Our Froebel Play Model treats play as the serious, joyful work of childhood. Rather than rote memorization, children discover universal patterns of mathematics, symmetry, and harmony through self-directed creative activity.
             </p>
 
             <div className="flex flex-wrap gap-2.5 pt-2">
@@ -125,13 +135,13 @@ export default function FroebelModelPage() {
                 🌱 Kindergarten Garden Patch
               </span>
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                🪵 10 Sequenced Wooden Gifts
+                🪵 Sequenced Wooden &ldquo;Gifts&rdquo;
               </span>
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                🎨 Creative Occupations
+                🎨 Creative &ldquo;Occupations&rdquo;
               </span>
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                🎵 Mother Songs & Movement
+                🎵 Mother Songs & Movement Circles
               </span>
             </div>
 
@@ -140,86 +150,68 @@ export default function FroebelModelPage() {
                 href="/admission"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#F65A36] hover:bg-[#E04825] text-white font-outfit text-sm font-bold transition-all shadow-sm hover:shadow-md"
               >
-                <span>Experience Froebel Classroom Tour</span>
+                <span>Book Froebel Campus Walkthrough</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
-                href="/assets/Little_Cambridge_Global_Preschool_Brochure (1).pdf"
+                href="/assests/Little Cambridge Global Preschool Brochure.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-[#0F2040] border border-slate-200/80 font-outfit text-sm font-bold transition-all shadow-xs"
               >
                 <Download className="w-4 h-4 text-[#F65A36]" />
-                <span>Brochure Curriculum Guide</span>
+                <span>Download Official Brochure PDF</span>
               </a>
             </div>
           </div>
 
-          {/* Froebel Philosophy Card / Diagram */}
-          <div className="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-soft relative">
-            <div className="relative -mx-6 -mt-6 sm:-mx-8 sm:-mt-8 mb-6 h-52 overflow-hidden rounded-t-3xl">
-              <Image src="/programs/creative_play_lab.jpg" alt="Children building colorful shapes together through creative play" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F2040]/65 to-transparent" />
-              <p className="absolute bottom-4 left-5 text-sm font-bold text-white">Learning through play, making and discovery</p>
-            </div>
-            <div className="absolute top-4 right-4">
-              <span className="w-3 h-3 rounded-full bg-[#F65A36] inline-block animate-ping" />
-            </div>
-
-            <h3 className="font-outfit text-lg font-black text-[#0F2040] mb-4 flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-[#FDB813]" />
-              <span>Core Froebel Pedagogical Creed</span>
-            </h3>
-
-            <div className="space-y-4">
-              <div className="p-4 rounded-2xl bg-[#FFF6F2] border border-[#F65A36]/20">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#F65A36] mb-1">
-                  1. Unity & Interconnectedness
-                </p>
-                <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                  All things in the universe are connected—from geometric spheres and cubes to living plants and human community.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl bg-[#F0FDF4] border border-[#10B981]/20">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#10B981] mb-1">
-                  2. Learning Through Self-Activity
-                </p>
-                <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                  Children do not learn by passively receiving information; they learn by actively transforming raw materials with their own hands.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl bg-[#EFF6FF] border border-[#3B82F6]/20">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#3B82F6] mb-1">
-                  3. Nature as the Master Teacher
-                </p>
-                <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                  Children are like tender seedlings in a garden; our educators are skilled gardeners who nurture growth rather than forcing it.
+          {/* Froebel Model Visual Card */}
+          <div className="lg:col-span-5 bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-soft relative overflow-hidden">
+            <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-100 shadow-inner">
+              <Image
+                src="/assests/frobel_model_School.jpeg"
+                alt="Little Cambridge Global Preschool & Day Care - Froebel / Playway School campus"
+                fill
+                sizes="(max-width: 1024px) 100vw, 450px"
+                className="object-cover"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0F2040]/80 via-transparent to-transparent" />
+              <div className="absolute bottom-3 left-4 right-4 text-white">
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#FDB813] block">
+                  Official Campus Architecture
+                </span>
+                <p className="font-outfit text-sm sm:text-base font-bold">
+                  Froebel / Playway Campus & Outdoor Kindergarten Patch
                 </p>
               </div>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-slate-500">
-              <span>Ages: 1.5 to 6 Years</span>
-              <span className="text-[#F65A36]">Little Cambridge Campus</span>
+            <div className="mt-4 p-4 rounded-2xl bg-[#FFF6F2] border border-[#F65A36]/20">
+              <div className="flex items-center justify-between text-xs font-bold text-[#F65A36] mb-1">
+                <span>Model Investment Benchmark</span>
+                <span>₹ 5 – 7 Lakh</span>
+              </div>
+              <p className="text-xs text-slate-600 font-medium leading-relaxed">
+                Turnkey setup covering wooden architectural blocks, nature garden infrastructure, child-safe ergonomic furniture, and certified teacher training manuals.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 1: Froebel's "Gifts" Interactive Explorer */}
+      {/* SECTION 1: Froebel's "Gifts" (Structured Play) */}
       <section className="py-16 sm:py-20 bg-white border-y border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="px-3 py-1 rounded-full bg-[#FFF2EE] text-[#F65A36] text-xs font-bold uppercase tracking-wider">
-              Tactile Mathematical Geometry
+              From Unity to Complex Geometry
             </span>
             <h2 className="font-outfit text-2xl sm:text-4xl font-black text-[#0F2040] mt-3">
               Froebel&apos;s &ldquo;Gifts&rdquo; (Structured Play)
             </h2>
-            <p className="mt-3 text-sm text-slate-600 font-medium">
-              Carefully sequenced wooden spheres, cylinders, divided cubes, parquetry tiles, and rings that progress from simple unity to complex spatial geometry.
+            <p className="mt-3 text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
+              Carefully sequenced wooden spheres, cylinders, divided cubes, parquetry tiles, and rings that progress from simple unity to complex geometry:
             </p>
 
             {/* Gift Forms Tabs */}
@@ -234,9 +226,9 @@ export default function FroebelModelPage() {
                       : "text-slate-600 hover:text-[#0F2040]"
                   }`}
                 >
-                  {tab === "life" && "1. Forms of Life"}
-                  {tab === "knowledge" && "2. Forms of Knowledge"}
-                  {tab === "beauty" && "3. Forms of Beauty"}
+                  {tab === "life" && "Forms of Life"}
+                  {tab === "knowledge" && "Forms of Knowledge"}
+                  {tab === "beauty" && "Forms of Beauty"}
                 </button>
               ))}
             </div>
@@ -263,7 +255,7 @@ export default function FroebelModelPage() {
                     </h3>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-600">
-                    Gifts 1 to 10 Continuum
+                    Froebel Gifts Series
                   </span>
                 </div>
 
@@ -288,54 +280,21 @@ export default function FroebelModelPage() {
               </motion.div>
             </AnimatePresence>
           </div>
-
-          {/* 3 Gift Spheres Visual Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
-            <div className="bg-[#FAF8F5] rounded-2xl p-5 border border-slate-200">
-              <div className="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center text-[#F65A36] font-bold mb-3">
-                1-2
-              </div>
-              <h4 className="font-outfit text-base font-bold text-[#0F2040]">Gift 1 & 2: Sphere & Cylinder</h4>
-              <p className="text-xs text-slate-600 mt-1 font-medium">
-                Soft woolen yarn spheres in 6 primary/secondary colors followed by solid wooden sphere, cube, and cylinder exploring continuous motion vs rest.
-              </p>
-            </div>
-
-            <div className="bg-[#FAF8F5] rounded-2xl p-5 border border-slate-200">
-              <div className="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center text-amber-700 font-bold mb-3">
-                3-6
-              </div>
-              <h4 className="font-outfit text-base font-bold text-[#0F2040]">Gift 3–6: Divided Cubes</h4>
-              <p className="text-xs text-slate-600 mt-1 font-medium">
-                Cubes divided into 8 smaller cubes, oblong plinths, and triangular prisms. Children explore fractions, scale, stability, and architectural enclosure.
-              </p>
-            </div>
-
-            <div className="bg-[#FAF8F5] rounded-2xl p-5 border border-slate-200">
-              <div className="w-10 h-10 rounded-xl bg-rose-100 flex items-center justify-center text-rose-700 font-bold mb-3">
-                7-9
-              </div>
-              <h4 className="font-outfit text-base font-bold text-[#0F2040]">Gift 7–9: Parquetry & Rings</h4>
-              <p className="text-xs text-slate-600 mt-1 font-medium">
-                Transitioning from 3D solids to 2D surfaces and lines. Wooden parquetry tablets, wire rings, and jointed sticks creating intricate kaleidoscopic mandalas.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
-      {/* SECTION 2: Froebel's "Occupations" (Creative Arts & Nature) */}
+      {/* SECTION 2: Froebel's "Occupations" (Creative Arts) */}
       <section className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-5 space-y-4">
             <span className="px-3 py-1 rounded-full bg-[#FFF2EE] text-[#F65A36] text-xs font-bold uppercase tracking-wider">
-              Creative Arts & Nature
+              Creative Arts & Transformations
             </span>
             <h2 className="font-outfit text-2xl sm:text-4xl font-black text-[#0F2040]">
               Froebel&apos;s &ldquo;Occupations&rdquo;
             </h2>
             <p className="text-sm text-slate-600 font-medium leading-relaxed">
-              While &ldquo;Gifts&rdquo; are assembled and disassembled without altering the materials, &ldquo;Occupations&rdquo; empower children to permanently transform raw raw materials into lasting creations.
+              Open-ended artistic workshops where children transform raw materials into lasting creations:
             </p>
 
             <div className="space-y-3 pt-2">
@@ -373,7 +332,7 @@ export default function FroebelModelPage() {
                 Hands-on Workshop Feature
               </span>
               <span className="text-xs font-bold text-slate-400">
-                Pillar I Workshop 0{activeOccupation + 1}
+                Froebel Occupation 0{activeOccupation + 1}
               </span>
             </div>
 
@@ -397,69 +356,27 @@ export default function FroebelModelPage() {
             <div className="grid grid-cols-2 gap-3">
               <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
                 <span className="text-lg font-black text-[#F65A36] block">100%</span>
-                <span className="text-[11px] font-bold text-slate-600">Organic & Non-Toxic Materials</span>
+                <span className="text-[11px] font-bold text-slate-600">Child-Led Creative Expression</span>
               </div>
               <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
                 <span className="text-lg font-black text-[#0F2040] block">Daily</span>
-                <span className="text-[11px] font-bold text-slate-600">Outdoor Garden Experience</span>
+                <span className="text-[11px] font-bold text-slate-600">Outdoor Herb & Flower Garden</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 3: Developmental Outcomes & Daily Rhythm */}
+      {/* SECTION 3: Developmental Outcome Banner */}
       <section className="py-16 bg-[#FFF9F5] border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <h2 className="font-outfit text-2xl sm:text-4xl font-black text-[#0F2040]">
-              Developmental Outcomes
-            </h2>
-            <p className="mt-2 text-sm text-slate-600 font-medium">
-              What your child accomplishes through the Froebel Play framework at Little Cambridge.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-2xl bg-orange-50 text-[#F65A36] flex items-center justify-center mb-4">
-                <Shapes className="w-5 h-5" />
-              </div>
-              <h3 className="font-outfit text-base font-bold text-[#0F2040] mb-1">Spatial Geometry</h3>
-              <p className="text-xs text-slate-600 font-medium leading-relaxed">
-                Extraordinary 3D visual perception, architectural balance, and intuitive fraction mastery before elementary school.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4">
-                <Heart className="w-5 h-5" />
-              </div>
-              <h3 className="font-outfit text-base font-bold text-[#0F2040] mb-1">Emotional Warmth</h3>
-              <p className="text-xs text-slate-600 font-medium leading-relaxed">
-                Nurtured through morning rhythm circles, empathetic group storytelling, and collaborative play without competition.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
-                <Flower2 className="w-5 h-5" />
-              </div>
-              <h3 className="font-outfit text-base font-bold text-[#0F2040] mb-1">Ecological Reverence</h3>
-              <p className="text-xs text-slate-600 font-medium leading-relaxed">
-                A lifelong love for nature cultivated through hands-in-dirt planting, seed germination, and outdoor butterfly gardens.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center mb-4">
-                <Palette className="w-5 h-5" />
-              </div>
-              <h3 className="font-outfit text-base font-bold text-[#0F2040] mb-1">Creative Confidence</h3>
-              <p className="text-xs text-slate-600 font-medium leading-relaxed">
-                Transforming raw materials into original artistic forms builds intrinsic creative problem-solving skills.
-              </p>
-            </div>
+          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#F65A36]/30 shadow-soft">
+            <span className="px-3 py-1 rounded-full bg-[#FFF2EE] text-[#F65A36] text-xs font-extrabold uppercase tracking-wider mb-4 inline-block">
+              Developmental Outcome
+            </span>
+            <h3 className="font-outfit text-2xl sm:text-3xl font-black text-[#0F2040] leading-snug">
+              Froebel learners develop extraordinary spatial reasoning, collaborative communication, emotional warmth, and an enduring love for nature and artistic expression.
+            </h3>
           </div>
 
           {/* Navigation to other models */}
@@ -473,12 +390,12 @@ export default function FroebelModelPage() {
             </Link>
 
             <div className="flex items-center gap-3">
-              <span className="text-xs font-bold text-slate-400">Next Pedagogical Pillar:</span>
+              <span className="text-xs font-bold text-slate-400">Next Pedagogical Model:</span>
               <Link
                 href="/models/montessori"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-[#0284C7]/40 text-[#0284C7] text-xs font-bold hover:bg-[#F0F9FF] transition-colors shadow-2xs"
               >
-                <span>The Montessori Model</span>
+                <span>Montessori Model (₹ 6 – 8 Lakh)</span>
                 <ChevronRight className="w-3.5 h-3.5" />
               </Link>
             </div>

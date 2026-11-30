@@ -23,54 +23,67 @@ import {
   ChevronRight,
   Download,
   Lightbulb,
+  Coins,
+  Monitor,
 } from "lucide-react";
 
 export default function SmartFuturisticModelPage() {
   const [activeSteamPillar, setActiveSteamPillar] = useState<number>(0);
-  const [activeSafetyTab, setActiveSafetyTab] = useState<number>(0);
 
   const steamPods = [
     {
-      title: "Tactile Coding Floor Bots (Screen-Free)",
+      title: "Tactile Coding Bots",
       icon: <Bot className="w-5 h-5 text-[#059669]" />,
-      tag: "Pure Kinesthetic Logic",
-      summary: "Children program tactile wooden robots using physical directional tiles (Forward, Turn Right, Loop, Debug). They master foundational algorithmic logic, computational sequencing, and conditional branching without ever touching a keyboard or glass screen.",
-      skills: "Algorithmic thinking, debugging patience, spatial orientation, early computer science concepts.",
+      tag: "Pure Screen-Free Logic",
+      summary:
+        "Children program wooden floor robots using physical directional tiles mastering sequencing, loops, and debugging before ever touching a keyboard.",
+      skills: "Sequencing logic, algorithmic loops, spatial directionality, and collaborative debugging.",
       techHighlight: "100% Screen-Free Physical Programming Tiles",
     },
     {
       title: "Maker & Tinkering Studio",
       icon: <Cpu className="w-5 h-5 text-[#059669]" />,
       tag: "Design Engineering & Hands-On Physics",
-      summary: "A wonderland of safe magnetic circuitry, wind-tunnel aerodynamics, light-table color optics, and upcycled rapid prototyping. Children test why bridges hold weight and how electricity travels through closed circuits safely.",
-      skills: "Hands-on engineering, trial-and-iteration resilience, causal scientific inquiry, materials mastery.",
-      techHighlight: "Safe Low-Voltage Magnetic Circuits & Aero-Tunnels",
+      summary:
+        "Safe magnetic circuits, wind-tunnel engineering, light-table optics, and recycled prototyping where young inventors test causal scientific principles.",
+      skills: "Hands-on engineering, trial-and-iteration resilience, light optics, and materials mastery.",
+      techHighlight: "Safe Magnetic Circuits & Wind-Tunnel Testing",
     },
     {
-      title: "Interactive Kinetic Projection Wall",
+      title: "Interactive Projection Wall",
       icon: <Sparkles className="w-5 h-5 text-[#059669]" />,
-      tag: "Full-Body Physical Movement Learning",
-      summary: "High-definition motion-sensing projection turns floor-to-ceiling walls into active learning arenas. Children tap, run, jump, and touch cosmic constellations, coral reef ecosystems, and giant number lines.",
-      skills: "Gross-motor coordination, active sensory immersion, collaborative group gameplay, scientific visualization.",
-      techHighlight: "Full-Body Kinetic Motion Tracking (No Handheld Devices)",
+      tag: "Kinesthetic Whole-Body Movement",
+      summary:
+        "Full-body kinetic walls turn numeracy, astronomy, and ocean ecology into active physical movement, combining gross-motor play with interactive concepts.",
+      skills: "Gross-motor agility, kinesthetic learning, planetary astronomy, and marine ecology.",
+      techHighlight: "Full-Body Kinetic Movement Tracking",
     },
   ];
 
   const smartCampusFeatures = [
     {
-      title: "AI-Assisted Safety & Access Control",
+      title: "AI-Assisted Safety & Access",
       icon: <ShieldCheck className="w-5 h-5 text-[#059669]" />,
-      details: "Biometric & RFID access at all campus entry points. Children are released exclusively to pre-verified guardians with OTP verification. Automated real-time mobile app alerts notify parents the second their child is checked in or out.",
+      details:
+        "Facial-recognition / RFID pick-up authorization, live parent mobile updates, and real-time wellness logs.",
     },
     {
-      title: "Smart Climate & True HEPA H13 Clean Air",
+      title: "Smart Climate & HEPA Air",
       icon: <Leaf className="w-5 h-5 text-[#059669]" />,
-      details: "Continuous automated PM2.5 monitoring and hospital-grade HEPA H13 air filtration in every classroom ensure pristine air quality. Circadian daylight LED systems adjust temperature throughout the day to protect developing eyes.",
+      details:
+        "Automated PM2.5 air purification and circadian daylight LEDs protect growing lungs and eyes.",
     },
     {
-      title: "Little Eco-Scientists & Sustainability Lab",
+      title: "Little Eco-Scientists",
       icon: <Sun className="w-5 h-5 text-[#059669]" />,
-      details: "Solar-powered garden irrigation stations, rainwater harvesting demonstration tubes, and compost sorting modules. Children learn United Nations Sustainable Development Goals (SDGs) naturally through practical daily care.",
+      details:
+        "Solar-powered garden stations and water-conservation experiments instill UN Sustainable Development values early.",
+    },
+    {
+      title: "Smart Board Integration",
+      icon: <Monitor className="w-5 h-5 text-[#059669]" />,
+      details:
+        "Smart visualized curriculum and AR app facilitating collaborative group engagement without passive individual screen isolation.",
     },
   ];
 
@@ -89,7 +102,7 @@ export default function SmartFuturisticModelPage() {
             <span>Back to All Models</span>
           </Link>
           <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-            <span>Pedagogical Pillar III</span>
+            <span>Pedagogical Model 03</span>
             <span className="text-slate-300">•</span>
             <span className="text-[#059669]">Smart Futuristic Model</span>
           </div>
@@ -102,35 +115,44 @@ export default function SmartFuturisticModelPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#ECFDF5] border border-[#059669]/30 text-[#059669] text-xs font-extrabold uppercase tracking-wide">
-              <Bot className="w-4 h-4" />
-              <span>Pedagogical Pillar III • 2040s Workforce Readiness</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#ECFDF5] border border-[#059669]/30 text-[#059669] text-xs font-extrabold uppercase tracking-wide">
+                <Bot className="w-4 h-4" />
+                <span>Pedagogical Pillar III • 2040s Workforce Readiness</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-[#0F2040] text-xs font-extrabold shadow-2xs">
+                <Coins className="w-3.5 h-3.5 text-[#059669]" />
+                <span>Investment : ₹ 7 - 9 Lakh</span>
+              </span>
             </div>
 
             <h1 className="font-outfit text-3xl sm:text-5xl lg:text-6xl font-black text-[#0F2040] tracking-tight leading-tight">
-              Smart Futuristic Preschool Model
+              Smart Futuristic Model
             </h1>
 
             <p className="font-outfit text-lg sm:text-xl font-bold text-[#059669]">
               &ldquo;Where Tomorrow&apos;s Innovation Meets Responsible, Screen-Free Childhood&rdquo;
             </p>
 
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-              Today&apos;s preschoolers will graduate into the university and workforce landscape of the <strong>2040s</strong>. Our Smart Futuristic Model prepares young minds for a tech-augmented world through <strong>ethical, screen-free technology</strong>, hands-on STEAM engineering, ecological literacy, and intelligent campus infrastructure that keeps parents connected and children 100% safe.
+            <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+              Today&apos;s preschoolers will graduate into the workforce of the <strong>2040s</strong>. Our <strong>Smart Futuristic Model</strong> prepares young minds for a rapidly changing world through <strong>ethical, screen-free technology</strong>, early design thinking, sustainability labs, and intelligent campus infrastructure that keeps parents connected and children safe.
             </p>
 
             <div className="flex flex-wrap gap-2.5 pt-2">
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                🤖 Tactile Floor Coding Bots (No Screens)
+                🤖 Tactile Floor Coding Bots
               </span>
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                🛡️ AI-Assisted Safety & Access Control
+                🔬 Maker &amp; Tinkering Studio
               </span>
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                💨 True HEPA H13 Air Purification
+                🛡️ AI-Assisted Safety &amp; Access
               </span>
               <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
-                ☀️ Solar-Powered Eco-Labs
+                💨 Automated HEPA PM2.5 Air
+              </span>
+              <span className="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 shadow-xs">
+                ☀️ Little Eco-Scientists Lab
               </span>
             </div>
 
@@ -139,79 +161,68 @@ export default function SmartFuturisticModelPage() {
                 href="/admission"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#059669] hover:bg-[#047857] text-white font-outfit text-sm font-bold transition-all shadow-sm hover:shadow-md"
               >
-                <span>Tour Our Smart STEAM & Robotics Pod</span>
+                <span>Tour Our Smart STEAM &amp; Robotics Pod</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
-                href="/assets/Little_Cambridge_Global_Preschool_Brochure (1).pdf"
+                href="/assests/Little Cambridge Global Preschool Brochure.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-[#0F2040] border border-slate-200/80 font-outfit text-sm font-bold transition-all shadow-xs"
               >
                 <Download className="w-4 h-4 text-[#059669]" />
-                <span>Prospectus & Tech Matrix</span>
+                <span>Download Official Brochure PDF</span>
               </a>
             </div>
           </div>
 
-          {/* Zero Passive Screen Policy Hero Card */}
-          <div className="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-soft">
-            <div className="relative -mx-6 -mt-6 sm:-mx-8 sm:-mt-8 mb-6 h-52 overflow-hidden rounded-t-3xl">
-              <Image src="/programs/stem_explorers.jpg" alt="Children exploring science and nature together" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F2040]/65 to-transparent" />
-              <p className="absolute bottom-4 left-5 text-sm font-bold text-white">Curiosity powered by hands-on discovery</p>
+          {/* Smart Futuristic Visual Card */}
+          <div className="lg:col-span-5 bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-soft relative overflow-hidden">
+            <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-100 shadow-inner">
+              <Image
+                src="/assests/smart_futuristic.jpeg"
+                alt="Little Cambridge Global Preschool & Day Care - Smart Lab setup"
+                fill
+                sizes="(max-width: 1024px) 100vw, 450px"
+                className="object-cover"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0F2040]/80 via-transparent to-transparent" />
+              <div className="absolute bottom-3 left-4 right-4 text-white">
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#FDB813] block">
+                  Official Smart Lab Architecture
+                </span>
+                <p className="font-outfit text-sm sm:text-base font-bold">
+                  Smart Lab with Tactile Coding Bots &amp; STEAM Pods
+                </p>
+              </div>
             </div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-[#059669] text-xs font-black uppercase tracking-wider mb-3">
-              <EyeOff className="w-3.5 h-3.5" />
-              <span>Core Institutional Mandate</span>
-            </div>
 
-            <h3 className="font-outfit text-2xl font-black text-[#0F2040] mb-3">
-              Our Zero Passive Screen Policy
-            </h3>
-
-            <p className="text-sm text-slate-600 leading-relaxed font-medium mb-5">
-              Unlike many modern schools that hand preschoolers iPads or leave YouTube cartoons playing, Little Cambridge enforces a strict <strong>Zero Passive Screen Rule</strong>.
-            </p>
-
-            <div className="space-y-3">
-              <div className="p-3.5 rounded-2xl bg-[#FEF2F2] border border-red-200 flex items-start gap-3">
-                <span className="text-red-500 font-bold text-sm shrink-0">✕</span>
-                <p className="text-xs text-slate-700 font-medium">
-                  <strong>Zero Individual Tablets & Smartphones:</strong> Children never stare blankly into blue-light touchscreens.
-                </p>
+            <div className="mt-4 p-4 rounded-2xl bg-[#ECFDF5] border border-[#059669]/20">
+              <div className="flex items-center justify-between text-xs font-bold text-[#059669] mb-1">
+                <span>Model Investment Benchmark</span>
+                <span>₹ 7 – 9 Lakh</span>
               </div>
-
-              <div className="p-3.5 rounded-2xl bg-[#ECFDF5] border border-[#059669]/20 flex items-start gap-3">
-                <CheckCircle2 className="w-4 h-4 text-[#059669] shrink-0 mt-0.5" />
-                <p className="text-xs text-slate-700 font-medium">
-                  <strong>100% Tangible & Kinesthetic:</strong> Robots are wooden blocks with tangible wheel gears. Coding is done with wooden directional arrows on the floor.
-                </p>
-              </div>
-
-              <div className="p-3.5 rounded-2xl bg-[#ECFDF5] border border-[#059669]/20 flex items-start gap-3">
-                <CheckCircle2 className="w-4 h-4 text-[#059669] shrink-0 mt-0.5" />
-                <p className="text-xs text-slate-700 font-medium">
-                  <strong>Collaborative & Teacher-Guided:</strong> Every technology interaction is collaborative, highly physical, and mediated by certified mentors.
-                </p>
-              </div>
+              <p className="text-xs text-slate-600 font-medium leading-relaxed">
+                Turnkey setup covering physical screen-free robots, magnetic tinkering stations, kinetic projection walls, AI access software, and hospital-grade HEPA H13 climate pods.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 1: Interactive STEAM & Robotics Pods */}
+      {/* SECTION 1: Screen-Free Robotics & STEAM from Page 6 */}
       <section className="py-16 sm:py-20 bg-white border-y border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="px-3 py-1 rounded-full bg-[#ECFDF5] text-[#059669] text-xs font-bold uppercase tracking-wider">
-              Screen-Free Robotics & STEAM
+              Screen-Free Robotics &amp; STEAM
             </span>
             <h2 className="font-outfit text-2xl sm:text-4xl font-black text-[#0F2040] mt-3">
               Hands-On Innovation Studios
             </h2>
-            <p className="mt-3 text-sm text-slate-600 font-medium">
-              Explore the three interactive technology labs where our young learners build the foundation for 21st-century problem solving.
+            <p className="mt-3 text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
+              Explore the hands-on engineering, kinetic projection, and screen-free robotics pods detailed in the curriculum guide:
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
@@ -225,7 +236,7 @@ export default function SmartFuturisticModelPage() {
                       : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
                   }`}
                 >
-                  {pod.title.split(" ")[0]} Studio
+                  {pod.title}
                 </button>
               ))}
             </div>
@@ -267,7 +278,7 @@ export default function SmartFuturisticModelPage() {
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs">
                   <p className="text-xs font-bold uppercase tracking-wider text-[#059669] mb-1">
-                    Cognitive & Engineering Skills Mastered:
+                    Cognitive &amp; Engineering Skills Mastered:
                   </p>
                   <p className="text-xs sm:text-sm text-slate-800 font-semibold leading-relaxed">
                     {currentPod.skills}
@@ -279,65 +290,79 @@ export default function SmartFuturisticModelPage() {
         </div>
       </section>
 
-      {/* SECTION 2: Smart Campus & Eco-Innovation */}
+      {/* SECTION 2: Smart Campus & Eco-Innovation from Page 6 */}
       <section className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="px-3 py-1 rounded-full bg-[#ECFDF5] text-[#059669] text-xs font-bold uppercase tracking-wider">
-            Health, Eco-Awareness & Security
+            Health, Eco-Awareness &amp; Security
           </span>
           <h2 className="font-outfit text-2xl sm:text-4xl font-black text-[#0F2040] mt-3">
-            Smart Campus Infrastructure
+            Smart Campus &amp; Eco-Innovation
           </h2>
-          <p className="mt-2 text-sm text-slate-600 font-medium">
-            Intelligent design ensuring children grow in an environment that is clinically safe, biophilic, and parents remain connected.
+          <p className="mt-2 text-sm sm:text-base text-slate-600 font-medium">
+            Intelligent campus infrastructure that keeps parents connected and children clinically safe.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {smartCampusFeatures.map((feat, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between"
+              className="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-soft flex flex-col justify-between"
             >
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#ECFDF5] text-[#059669] flex items-center justify-center mb-4 shadow-2xs">
                   {feat.icon}
                 </div>
-                <h3 className="font-outfit text-lg font-bold text-[#0F2040] mb-2">
+                <h3 className="font-outfit text-base font-bold text-[#0F2040] mb-2">
                   {feat.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
+                <p className="text-xs text-slate-600 font-medium leading-relaxed">
                   {feat.details}
                 </p>
               </div>
 
               <div className="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-[#059669]">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Active Across All Campuses</span>
+                <span>Verified Standard</span>
               </div>
             </div>
           ))}
         </div>
+      </section>
 
-        {/* Navigation to other models */}
-        <div className="mt-14 pt-8 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <Link
-            href="/models/montessori"
-            className="text-xs sm:text-sm font-bold text-slate-600 hover:text-[#0F2040] inline-flex items-center gap-1.5"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>Previous: The Montessori Model</span>
-          </Link>
+      {/* SECTION 3: Zero Passive Screen Policy Banner from Page 6 */}
+      <section className="py-16 bg-[#F0FDF4] border-t border-slate-200/80">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#059669]/30 shadow-soft">
+            <span className="px-3 py-1 rounded-full bg-[#ECFDF5] text-[#059669] text-xs font-extrabold uppercase tracking-wider mb-4 inline-block">
+              Institutional Mandate
+            </span>
+            <h3 className="font-outfit text-2xl sm:text-3xl font-black text-[#0F2040] leading-snug">
+              Zero Passive Screen Policy: Children never sit passively in front of tablets or TVs. Every digital or robotic tool on campus is collaborative, kinesthetic, and teacher-facilitated.
+            </h3>
+          </div>
 
-          <div className="flex items-center gap-3">
-            <span className="text-xs font-bold text-slate-400">View Full Architecture:</span>
+          {/* Navigation to other models */}
+          <div className="mt-14 pt-8 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
             <Link
-              href="/models"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0F2040] text-white text-xs font-bold hover:bg-[#1a3464] transition-colors shadow-2xs"
+              href="/models/montessori"
+              className="text-xs sm:text-sm font-bold text-slate-600 hover:text-[#0F2040] inline-flex items-center gap-1.5"
             >
-              <span>Compare All 3 Models</span>
-              <ChevronRight className="w-3.5 h-3.5 text-[#FDB813]" />
+              <ArrowLeft className="w-4 h-4" />
+              <span>Previous: Montessori Model (₹ 6 – 8 Lakh)</span>
             </Link>
+
+            <div className="flex items-center gap-3">
+              <span className="text-xs font-bold text-slate-400">View Full Architecture:</span>
+              <Link
+                href="/models"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0F2040] text-white text-xs font-bold hover:bg-[#1a3464] transition-colors shadow-2xs"
+              >
+                <span>Compare All 3 Models</span>
+                <ChevronRight className="w-3.5 h-3.5 text-[#FDB813]" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>

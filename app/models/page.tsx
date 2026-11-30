@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   Sparkles,
@@ -16,6 +17,7 @@ import {
   ChevronRight,
   Download,
   BookOpen,
+  Coins,
 } from "lucide-react";
 
 export default function ModelsOverviewPage() {
@@ -24,34 +26,38 @@ export default function ModelsOverviewPage() {
       time: "09:00 – 09:30 AM",
       session: "Warm Welcome, Health Check & Mindfulness",
       pedagogy: "Froebel Greeting Circle Songs & Social-Emotional Breathing",
-      tag: "Froebel Pillar",
+      tag: "Froebel Model",
       color: "border-l-[#F65A36] bg-[#FFF8F5]",
     },
     {
       time: "09:30 – 10:30 AM",
       session: "Uninterrupted Montessori Work Cycle",
-      pedagogy: "Individual selection of Practical Life, Sensorial, Phonics & Concrete Math apparatus",
-      tag: "Montessori Pillar",
+      pedagogy:
+        "Individual selection of Practical Life, Sensorial, Phonics & Concrete Math apparatus",
+      tag: "Montessori Model",
       color: "border-l-[#0284C7] bg-[#F0F9FF]",
     },
     {
       time: "10:30 – 11:15 AM",
       session: "Nutritious Organic Fruit Break & Nature Garden",
-      pedagogy: "Outdoor Kindergarten patch, herb bed care, sensory sandpit & gross-motor agility",
-      tag: "Froebel Pillar",
+      pedagogy:
+        "Outdoor Kindergarten patch, herb bed care, sensory sandpit & gross-motor agility",
+      tag: "Froebel Model",
       color: "border-l-[#F65A36] bg-[#FFF8F5]",
     },
     {
       time: "11:15 – 12:15 PM",
       session: "Smart Futuristic STEAM Lab & Occupations",
-      pedagogy: "Screen-free tactile coding floor bots, maker tinkering, kinetic projection walls & art craft",
+      pedagogy:
+        "Screen-free tactile coding floor bots, maker tinkering, kinetic projection walls & art craft",
       tag: "Smart Futuristic",
       color: "border-l-[#059669] bg-[#F0FDF4]",
     },
     {
       time: "12:15 – 01:00 PM",
       session: "Storytelling Theater & Reflection Circle",
-      pedagogy: "Community synthesis, puppet theater, mindful gratitude & dispersal (Day Care continues to lunch)",
+      pedagogy:
+        "Community synthesis, puppet theater, mindful gratitude & dispersal (Day Care continues to lunch)",
       tag: "Synthesis",
       color: "border-l-[#0F2040] bg-slate-50",
     },
@@ -60,33 +66,39 @@ export default function ModelsOverviewPage() {
   const modelsList = [
     {
       id: "froebel",
-      title: "Froebel Play Model",
+      title: "Froebel / Playway Model",
       subtitle: "Heart & Imagination",
-      founder: "Friedrich Froebel (Founder of Kindergarten)",
+      investment: "Investment : ₹ 5 - 7 Lakh",
+      founder: "Friedrich Froebel (Creator of Kindergarten)",
+      image: "/assests/frobel_model_School.jpeg",
       accentColor: "#F65A36",
       bgGradient: "from-[#FFF6F2] to-[#FFF0EA]",
       icon: <Shapes className="w-6 h-6 text-[#F65A36]" />,
-      summary: "Treats play as the serious, joyful work of childhood. Sequenced wooden Gifts 1–10, creative artistic Occupations, and outdoor Kindergarten garden patches cultivate intuitive geometry, empathy, and reverence for nature.",
+      summary:
+        "Treats play as the serious, joyful work of childhood. Sequenced wooden Gifts 1–10, creative artistic Occupations, and outdoor Kindergarten garden patches cultivate intuitive geometry, empathy, and reverence for nature.",
       corePoints: [
-        "Wooden Gifts: Spheres, Cubes & Parquetry",
-        "Forms of Life, Knowledge & Beauty",
+        "Wooden Gifts: Spheres, Cubes, Parquetry Tiles & Rings",
+        "Forms of Life, Forms of Knowledge & Forms of Beauty",
         "Tactile Craft & Origami Occupations",
-        "Outdoor Garden Pedagogy",
+        "Outdoor Garden Pedagogy & Mother Songs",
       ],
       link: "/models/froebel",
     },
     {
       id: "montessori",
-      title: "The Montessori Model",
+      title: "Montessori Model",
       subtitle: "Focus & Independence",
+      investment: "Investment : ₹ 6 - 8 Lakh",
       founder: "Dr. Maria Montessori (Physician & Educator)",
+      image: "/assests/montessori_model.jpeg",
       accentColor: "#0284C7",
       bgGradient: "from-[#F0F9FF] to-[#E6F4FE]",
       icon: <Brain className="w-6 h-6 text-[#0284C7]" />,
-      summary: "Scientific prepared environment featuring low wooden shelving and self-correcting apparatus. Uninterrupted work cycles enable children to follow sensitive periods, building executive concentration and genuine self-reliance.",
+      summary:
+        "Scientific prepared environment featuring child-sized wooden shelving, self-correcting apparatus, and uninterrupted work cycles aligned with sensitive periods, building executive concentration and genuine self-reliance.",
       corePoints: [
-        "5 Prepared Studio Zones (Practical Life to Cosmic)",
-        "Self-Correcting 'Control of Error' Design",
+        "5 Prepared Studio Zones (Practical Life to Cosmic Studies)",
+        "Self-Correcting Motor Skills Materials (Zero Fear of Error)",
         "Tactile Sandpaper Phonics & Cursive Tracing",
         "Golden Bead Concrete Decimal Math (1 to 1,000)",
       ],
@@ -96,13 +108,16 @@ export default function ModelsOverviewPage() {
       id: "smart-futuristic",
       title: "Smart Futuristic Model",
       subtitle: "Curiosity & Future Readiness",
+      investment: "Investment : ₹ 7 - 9 Lakh",
       founder: "Tomorrow's Innovation (2040s Workforce)",
+      image: "/assests/smart_futuristic.jpeg",
       accentColor: "#059669",
       bgGradient: "from-[#F0FDF4] to-[#E7F8F0]",
       icon: <Bot className="w-6 h-6 text-[#059669]" />,
-      summary: "Prepares children for a rapidly evolving world through screen-free robotics, physical directional tile coding, maker tinkering, and AI-assisted campus health and safety protocols with zero passive screen time.",
+      summary:
+        "Prepares children for a rapidly changing world through screen-free robotics, physical directional tile coding, maker tinkering, and AI-assisted campus health and safety protocols with zero passive screen time.",
       corePoints: [
-        "Screen-Free Wooden Floor Coding Bots",
+        "Screen-Free Wooden Floor Coding Bots (No screens)",
         "Zero Passive Screen Policy (No iPads / TVs)",
         "Interactive Full-Body Kinetic Projection Walls",
         "AI Pick-Up Access & True HEPA H13 Air Purification",
@@ -112,7 +127,7 @@ export default function ModelsOverviewPage() {
   ];
 
   return (
-    <div className="w-full min-h-screen bg-[#FAF8F5] text-[#0F2040] font-jakarta selection:bg-[#FFEFE6] selection:text-[#F65A36]">
+    <div className="w-full md:mt-24  mt-4 min-h-screen bg-[#FAF8F5] text-[#0F2040] font-jakarta selection:bg-[#FFEFE6] selection:text-[#F65A36]">
       {/* Header */}
       <section className="relative pt-16 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFF5EE] border border-[#F65A36]/20 text-[#F65A36] text-xs font-bold uppercase tracking-wide shadow-xs mb-4">
@@ -124,8 +139,12 @@ export default function ModelsOverviewPage() {
           Our Tri-Pedagogical Learning Framework
         </h1>
 
-        <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto font-medium">
-          &ldquo;Where Timeless Early Childhood Wisdom Meets Tomorrow&apos;s Innovation.&rdquo; Discover how Little Cambridge unites three legendary philosophies into one cohesive daily rhythm.
+        <p className="mt-3 font-outfit text-base sm:text-lg font-bold text-[#F65A36]">
+          &ldquo;Global standards, joyful beginnings, limitless futures&rdquo;
+        </p>
+
+        <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-3xl mx-auto font-medium leading-relaxed">
+          Nurturing curious, compassionate, and future-ready learners (<strong>Ages 1 Year to 6 Years</strong>) through an exclusive tri-pedagogical framework uniting three world-renowned educational philosophies.
         </p>
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -154,51 +173,72 @@ export default function ModelsOverviewPage() {
           {modelsList.map((m) => (
             <div
               key={m.id}
-              className={`rounded-3xl p-7 border border-slate-200/80 shadow-soft bg-gradient-to-b ${m.bgGradient} flex flex-col justify-between`}
+              className={`rounded-3xl border border-slate-200/80 shadow-soft bg-gradient-to-b ${m.bgGradient} flex flex-col justify-between overflow-hidden`}
             >
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center justify-center mb-4">
-                  {m.icon}
+              <div className="relative h-48 w-full overflow-hidden">
+                <Image
+                  src={m.image}
+                  alt={m.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F2040]/85 via-[#0F2040]/25 to-transparent" />
+                <div className="absolute top-3 right-3">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/95 text-[11px] font-extrabold text-[#0F2040] shadow-xs">
+                    <Coins className="w-3 h-3 text-[#F65A36]" />
+                    {m.investment}
+                  </span>
                 </div>
-                <h2 className="font-outfit text-2xl font-black text-[#0F2040]">
-                  {m.title}
-                </h2>
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-500 mt-0.5">
-                  {m.subtitle}
-                </p>
-                <p className="text-[11px] font-semibold text-slate-400 mb-4">
-                  {m.founder}
-                </p>
-
-                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium mb-6">
-                  {m.summary}
-                </p>
-
-                <div className="space-y-2 pt-2 border-t border-slate-200/60">
-                  <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
-                    Signature Curriculum Elements:
+                <div className="absolute bottom-3 left-4 right-4 text-white">
+                  <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#FDB813]">
+                    {m.subtitle}
                   </p>
-                  {m.corePoints.map((pt, i) => (
-                    <div key={i} className="flex items-start gap-2 text-xs font-medium text-slate-700">
-                      <CheckCircle2
-                        className="w-3.5 h-3.5 shrink-0 mt-0.5"
-                        style={{ color: m.accentColor }}
-                      />
-                      <span>{pt}</span>
-                    </div>
-                  ))}
+                  <h2 className="font-outfit text-xl font-bold leading-tight">
+                    {m.title}
+                  </h2>
                 </div>
               </div>
 
-              <div className="pt-6 mt-6 border-t border-slate-200/60">
-                <Link
-                  href={m.link}
-                  className="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl font-outfit text-xs sm:text-sm font-bold text-white transition-all shadow-sm hover:shadow-md"
-                  style={{ backgroundColor: m.accentColor }}
-                >
-                  <span>Explore {m.title}</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+              <div className="p-6 flex flex-col justify-between flex-1">
+                <div>
+                  <p className="text-[11px] font-semibold text-slate-500 mb-3">
+                    {m.founder}
+                  </p>
+
+                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium mb-5">
+                    {m.summary}
+                  </p>
+
+                  <div className="space-y-2 pt-2 border-t border-slate-200/60">
+                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                      Signature Elements:
+                    </p>
+                    {m.corePoints.map((pt, i) => (
+                      <div
+                        key={i}
+                        className="flex items-start gap-2 text-xs font-medium text-slate-700"
+                      >
+                        <CheckCircle2
+                          className="w-3.5 h-3.5 shrink-0 mt-0.5"
+                          style={{ color: m.accentColor }}
+                        />
+                        <span>{pt}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="pt-6 mt-6 border-t border-slate-200/60">
+                  <Link
+                    href={m.link}
+                    className="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl font-outfit text-xs sm:text-sm font-bold text-white transition-all shadow-sm hover:shadow-md"
+                    style={{ backgroundColor: m.accentColor }}
+                  >
+                    <span>Explore {m.title}</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
               </div>
             </div>
           ))}
