@@ -177,7 +177,7 @@ const Footer = () => {
                 <span>
                   <strong className="font-bold">Corporate office:</strong>
                   <br />
-                  Ganesh Nagar, New Delhi - 110092
+                  E 374, Nirman Vihar, Vikas Marg Opp. Metro Pillar No. 69, New Delhi-110092
                 </span>
               </li>
               <li className="flex items-center gap-3">
