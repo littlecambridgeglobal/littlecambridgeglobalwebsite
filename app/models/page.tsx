@@ -47,7 +47,7 @@ export default function ModelsOverviewPage() {
     },
     {
       time: "11:15 – 12:15 PM",
-      session: "Smart Futuristic STEAM Lab & Occupations",
+      session: "Smart Futuristic STEM Lab & Occupations",
       pedagogy:
         "Screen-free tactile coding floor bots, maker tinkering, kinetic projection walls & art craft",
       tag: "Smart Futuristic",
