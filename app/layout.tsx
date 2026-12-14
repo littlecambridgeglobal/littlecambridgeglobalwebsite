@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     shortcut: '/newlogo.jpeg',
   },
   openGraph: {
-    title: 'Little Cambridge Global | Little Steps to Global Success',
+    title: 'Little Cambridge Global | Turning Little Steps Into Global Success..',
     description:
       'A modern space where early learning feels like an adventure. Watch them discover their world with milestone-driven learning pathways, vibrant campuses, and joyful guidance.',
     url: 'https://littlecambridgeglobal.com',
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Little Cambridge Global | Little Steps to Global Success',
+    title: 'Little Cambridge Global | Turning Little Steps Into Global Success..',
     description:
       'A modern space where early learning feels like an adventure. Watch them discover their world with milestone-driven learning pathways, vibrant campuses, and joyful guidance.',
     images: ['/assets/trademark.jpeg'],
